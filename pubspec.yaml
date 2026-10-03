@@ -1,0 +1,144 @@
+name: lovy
+description: "Lovy — ứng dụng lưu giữ kỷ niệm dành cho các cặp đôi."
+publish_to: 'none'
+
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management (providers are hand-written, no codegen)
+  flutter_riverpod: ^2.6.1
+
+  # Navigation
+  go_router: ^17.0.0
+
+  # UI
+  flutter_screenutil: ^5.9.3
+  flutter_svg: ^2.2.3
+  cached_network_image: ^3.4.1
+  lottie: ^3.3.2
+  font_awesome_flutter: ^11.0.0
+
+  # Storage
+  shared_preferences: ^2.5.4
+
+  # Utils
+  intl: ^0.20.2
+  equatable: ^2.0.7
+  logger: ^2.6.2
+  image_picker: ^1.2.1
+  share_plus: ^12.0.0
+  uuid: ^4.5.1
+  path_provider: ^2.1.5
+  url_launcher: ^6.3.2
+
+  # Native splash — also imported at runtime for preserve()/remove()
+  flutter_native_splash: ^2.4.6
+  camera: ^0.12.1
+  photo_manager: ^3.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Launcher icon generator (build-time only)
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/images/
+    - assets/images/demo/
+    - assets/lottie/
+
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Nunito-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Nunito-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Nunito-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Nunito-Black.ttf
+          weight: 900
+
+# ---------------------------------------------------------------------------
+# Launcher icons — `dart run flutter_launcher_icons`
+# ---------------------------------------------------------------------------
+flutter_launcher_icons:
+  image_path: "assets/app_icon.png"
+
+  android: "ic_launcher"
+  adaptive_icon_background: "#FFF6F9"
+  adaptive_icon_foreground: "assets/adaptive_icon.png"
+  adaptive_icon_monochrome: "assets/adaptive_icon.png"
+  min_sdk_android: 21
+
+  ios: true
+  remove_alpha_ios: true
+  background_color_ios: "#FFF6F9"
+
+  web:
+    generate: true
+    image_path: "assets/app_icon.png"
+    background_color: "#FFF6F9"
+    theme_color: "#FF5C8A"
+
+  windows:
+    generate: true
+    image_path: "assets/app_icon.png"
+    icon_size: 256
+
+  macos:
+    generate: true
+    image_path: "assets/app_icon.png"
+
+  linux:
+    generate: true
+    image_path: "assets/app_icon.png"
+
+# ---------------------------------------------------------------------------
+# Native splash — `dart run flutter_native_splash:create`
+# Background matches LovyColors.light.bg / .dark.bg so the native frame
+# hands off to the Flutter splash with no color flash.
+# ---------------------------------------------------------------------------
+flutter_native_splash:
+  color: "#FFF6F9"
+  image: "assets/splash_icon.png"
+  color_dark: "#0E0709"
+  image_dark: "assets/splash_icon.png"
+
+  android: true
+  ios: true
+  web: true
+
+  android_12:
+    color: "#FFF6F9"
+    image: "assets/splash_icon.png"
+    icon_background_color: "#FFF6F9"
+    color_dark: "#0E0709"
+    image_dark: "assets/splash_icon.png"
+    icon_background_color_dark: "#0E0709"
+
+  android_gravity: center
+  ios_content_mode: center
+  web_image_mode: center
+
+  fullscreen: true

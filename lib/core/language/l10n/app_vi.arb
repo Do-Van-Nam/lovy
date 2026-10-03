@@ -1,0 +1,558 @@
+{
+  "@@locale": "vi",
+  "appName": "Lovy",
+  "@appName": {
+    "description": "Ten ung dung"
+  },
+  "commonSave": "Lưu",
+  "@commonSave": {
+    "description": "Nut luu chung"
+  },
+  "commonDone": "Xong",
+  "@commonDone": {
+    "description": "Nut dong/hoan tat"
+  },
+  "commonCancel": "Huỷ",
+  "@commonCancel": {
+    "description": "Nut huy"
+  },
+  "commonDelete": "Xoá",
+  "@commonDelete": {
+    "description": "Nut xoa"
+  },
+  "commonShare": "Chia sẻ",
+  "@commonShare": {
+    "description": "Nut chia se"
+  },
+  "commonBack": "Quay lại",
+  "@commonBack": {
+    "description": "Nhan tro nang nut quay lai"
+  },
+  "commonEdit": "Sửa",
+  "@commonEdit": {
+    "description": "Nhan tro nang nut sua"
+  },
+  "commonPhotos": "{count} ảnh",
+  "@commonPhotos": {
+    "description": "So luong anh",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTogether": "đang bên nhau",
+  "@homeTogether": {
+    "description": "Phu de duoi ten hai nguoi o trang chu"
+  },
+  "homeCounterLabel": "Ngày bên nhau",
+  "@homeCounterLabel": {
+    "description": "Nhan the dem ngay o trang chu"
+  },
+  "homeCounterSince": "kể từ {date}",
+  "@homeCounterSince": {
+    "description": "Ngay bat dau duoi so ngay ben nhau",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMilestone": "♥ {years} năm — còn {days} ngày",
+  "@homeMilestone": {
+    "description": "Huy hieu dem nguoc toi ky niem nam",
+    "placeholders": {
+      "years": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "homeMessageHint": "Nhắn cho {name}…",
+  "@homeMessageHint": {
+    "description": "Goi y o nhan tin o trang chu",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMessageSent": "Đã gửi tới {name}",
+  "@homeMessageSent": {
+    "description": "Xac nhan sau khi gui tin nhan",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeReactionSent": "Đã gửi {emoji}",
+  "@homeReactionSent": {
+    "description": "Xac nhan sau khi gui bieu cam",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      }
+    }
+  },
+  "homeAgeLine": "{age} tuổi · {date}",
+  "@homeAgeLine": {
+    "description": "Tuoi va ngay sinh tren the hai nguoi",
+    "placeholders": {
+      "age": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "homeNotifications": "Thông báo",
+  "@homeNotifications": {
+    "description": "Nhan tro nang nut chuong"
+  },
+  "homeNoNotifications": "Chưa có thông báo mới",
+  "@homeNoNotifications": {
+    "description": "Thong bao rong"
+  },
+  "cameraSendTo": "Gửi tới {name}",
+  "@cameraSendTo": {
+    "description": "Chip nguoi nhan tren man hinh chup anh",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraCaptionHint": "Thêm ghi chú…",
+  "@cameraCaptionHint": {
+    "description": "Goi y o ghi chu tren anh"
+  },
+  "cameraDefaultCaption": "Nhớ em 💗",
+  "@cameraDefaultCaption": {
+    "description": "Ghi chu mac dinh tren anh"
+  },
+  "cameraHint": "Ảnh sẽ hiện ngay trên màn hình của {name}",
+  "@cameraHint": {
+    "description": "Chu thich duoi nut chup",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraModePhoto": "Ảnh",
+  "@cameraModePhoto": {
+    "description": "Che do chup anh"
+  },
+  "cameraModeVideo": "Video 5s",
+  "@cameraModeVideo": {
+    "description": "Che do quay video"
+  },
+  "cameraFlash": "Đèn flash",
+  "@cameraFlash": {
+    "description": "Nhan tro nang nut flash"
+  },
+  "cameraFlip": "Đổi camera",
+  "@cameraFlip": {
+    "description": "Nhan tro nang nut doi camera"
+  },
+  "cameraGallery": "Thư viện",
+  "@cameraGallery": {
+    "description": "Nhan tro nang nut mo thu vien"
+  },
+  "cameraClose": "Đóng",
+  "@cameraClose": {
+    "description": "Nhan tro nang nut dong"
+  },
+  "cameraSent": "Đã gửi cho {name}",
+  "@cameraSent": {
+    "description": "Xac nhan sau khi gui anh",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraEmpty": "Chọn một ảnh để gửi",
+  "@cameraEmpty": {
+    "description": "Trang thai rong khi chua chon anh"
+  },
+  "cameraPermissionDenied": "Lovy chưa được phép dùng camera. Hãy bật quyền camera trong Cài đặt.",
+  "@cameraPermissionDenied": {
+    "description": "Thong bao khi nguoi dung tu choi quyen camera"
+  },
+  "cameraUnavailable": "Không mở được camera trên thiết bị này",
+  "@cameraUnavailable": {
+    "description": "Thong bao khi camera khong khoi dong duoc"
+  },
+  "cameraFlashUnavailable": "Camera này không có đèn flash",
+  "@cameraFlashUnavailable": {
+    "description": "Thong bao khi ong kinh hien tai khong ho tro flash"
+  },
+  "cameraCaptureFailed": "Chụp ảnh không thành công, thử lại nhé",
+  "@cameraCaptureFailed": {
+    "description": "Thong bao khi chup anh bi loi"
+  },
+  "onboardWelcomeTitle": "Chào mừng tới Lovy",
+  "@onboardWelcomeTitle": {
+    "description": "Tieu de buoc chao mung cua onboarding"
+  },
+  "onboardWelcomeBody": "Nơi cất giữ từng ngày bên nhau, từng bức ảnh và kỷ niệm của hai bạn.",
+  "@onboardWelcomeBody": {
+    "description": "Mo ta duoi tieu de chao mung"
+  },
+  "onboardStart": "Bắt đầu",
+  "@onboardStart": {
+    "description": "Nut o buoc chao mung"
+  },
+  "onboardNext": "Tiếp tục",
+  "@onboardNext": {
+    "description": "Nut sang buoc tiep theo"
+  },
+  "onboardFinish": "Hoàn tất",
+  "@onboardFinish": {
+    "description": "Nut ket thuc onboarding"
+  },
+  "onboardSinceTitle": "Hai bạn bắt đầu yêu từ ngày nào?",
+  "@onboardSinceTitle": {
+    "description": "Tieu de buoc chon ngay bat dau yeu"
+  },
+  "onboardSinceBody": "Lovy sẽ đếm từng ngày bên nhau kể từ hôm đó.",
+  "@onboardSinceBody": {
+    "description": "Mo ta buoc chon ngay bat dau yeu"
+  },
+  "onboardSincePick": "Chọn ngày",
+  "@onboardSincePick": {
+    "description": "Chu tren the chon ngay khi chua chon"
+  },
+  "onboardSinceDays": "{count} ngày bên nhau",
+  "@onboardSinceDays": {
+    "description": "So ngay ben nhau tinh tu ngay da chon",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardCoupleTitle": "Giới thiệu về hai bạn",
+  "@onboardCoupleTitle": {
+    "description": "Tieu de buoc nhap thong tin hai nguoi"
+  },
+  "onboardCoupleBody": "Tên, biệt danh và ngày sinh sẽ hiện trên màn hình chính.",
+  "@onboardCoupleBody": {
+    "description": "Mo ta buoc nhap thong tin hai nguoi"
+  },
+  "onboardHim": "Nam",
+  "@onboardHim": {
+    "description": "Tieu de phan thong tin nguoi nam"
+  },
+  "onboardHer": "Nữ",
+  "@onboardHer": {
+    "description": "Tieu de phan thong tin nguoi nu"
+  },
+  "onboardAddAvatar": "Thêm ảnh đại diện",
+  "@onboardAddAvatar": {
+    "description": "Nut them anh dai dien khi chua co anh"
+  },
+  "onboardBirthdayPick": "Chọn ngày sinh",
+  "@onboardBirthdayPick": {
+    "description": "Goi y o ngay sinh khi chua chon"
+  },
+  "onboardNameRequired": "Hãy nhập tên",
+  "@onboardNameRequired": {
+    "description": "Loi khi bo trong ten"
+  },
+  "onboardBirthdayRequired": "Hãy chọn ngày sinh",
+  "@onboardBirthdayRequired": {
+    "description": "Loi khi chua chon ngay sinh"
+  },
+  "onboardCoupleIncomplete": "Điền tên và ngày sinh của cả hai để tiếp tục",
+  "@onboardCoupleIncomplete": {
+    "description": "Loi tong khi thong tin hai nguoi chua du"
+  },
+  "memoriesTitle": "Kỷ niệm",
+  "@memoriesTitle": {
+    "description": "Tieu de man hinh ky niem"
+  },
+  "memoriesMoments": "{count} khoảnh khắc",
+  "@memoriesMoments": {
+    "description": "So khoanh khac duoi tieu de",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "memoriesTabGrid": "Lưới ảnh",
+  "@memoriesTabGrid": {
+    "description": "Tab luoi anh"
+  },
+  "memoriesTabCalendar": "Lịch",
+  "@memoriesTabCalendar": {
+    "description": "Tab lich"
+  },
+  "memoriesCreate": "Tạo kỷ niệm",
+  "@memoriesCreate": {
+    "description": "Nhan tro nang nut tao ky niem"
+  },
+  "memoriesStatPhotos": "ảnh",
+  "@memoriesStatPhotos": {
+    "description": "Don vi anh tren thanh thong ke"
+  },
+  "memoriesStatMonths": "tháng",
+  "@memoriesStatMonths": {
+    "description": "Don vi thang tren thanh thong ke"
+  },
+  "memoriesEmptyTitle": "Chưa có kỷ niệm nào",
+  "@memoriesEmptyTitle": {
+    "description": "Tieu de trang thai rong"
+  },
+  "memoriesEmptyDesc": "Chụp một tấm ảnh hoặc tạo kỷ niệm đầu tiên của hai người.",
+  "@memoriesEmptyDesc": {
+    "description": "Mo ta trang thai rong"
+  },
+  "memoriesPhotoBy": "{names} · {count} ảnh",
+  "@memoriesPhotoBy": {
+    "description": "Dong tac gia va so anh",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "memoriesDayPick": "Kỷ niệm trong ngày này",
+  "@memoriesDayPick": {
+    "description": "Tieu de sheet chon ky niem khi mot ngay co nhieu ky niem"
+  },
+  "memoryDetailTitle": "Chi tiết kỷ niệm",
+  "@memoryDetailTitle": {
+    "description": "Tieu de man hinh chi tiet"
+  },
+  "memoryEditTitle": "Sửa kỷ niệm",
+  "@memoryEditTitle": {
+    "description": "Tieu de man hinh sua"
+  },
+  "memoryCreateTitle": "Kỷ niệm mới",
+  "@memoryCreateTitle": {
+    "description": "Tieu de man hinh tao moi"
+  },
+  "memoryFieldName": "Tên kỷ niệm",
+  "@memoryFieldName": {
+    "description": "Nhan o ten ky niem"
+  },
+  "memoryFieldNote": "Ghi chú",
+  "@memoryFieldNote": {
+    "description": "Nhan o ghi chu"
+  },
+  "memoryFieldDate": "Ngày",
+  "@memoryFieldDate": {
+    "description": "Nhan dong chon ngay"
+  },
+  "memoryFieldPhotos": "Ảnh đã chọn",
+  "@memoryFieldPhotos": {
+    "description": "Nhan dong anh da chon"
+  },
+  "memoryChangeCover": "Đổi ảnh bìa",
+  "@memoryChangeCover": {
+    "description": "Nut doi anh bia"
+  },
+  "memorySave": "Lưu kỷ niệm",
+  "@memorySave": {
+    "description": "Nut luu ky niem"
+  },
+  "memoryDelete": "Xóa kỷ niệm",
+  "@memoryDelete": {
+    "description": "Nut xoa ky niem"
+  },
+  "memoryDeleteConfirm": "Xoá kỷ niệm này?",
+  "@memoryDeleteConfirm": {
+    "description": "Tieu de hop thoai xac nhan xoa"
+  },
+  "memoryDeleteConfirmDesc": "Ảnh và ghi chú của kỷ niệm sẽ bị xoá vĩnh viễn.",
+  "@memoryDeleteConfirmDesc": {
+    "description": "Mo ta hop thoai xac nhan xoa"
+  },
+  "memoryNoteHint": "Hôm đó có gì đáng nhớ?",
+  "@memoryNoteHint": {
+    "description": "Goi y o ghi chu"
+  },
+  "memoryNameHint": "Đặt tên cho kỷ niệm",
+  "@memoryNameHint": {
+    "description": "Goi y o ten ky niem"
+  },
+  "memoryNeedPhoto": "Chọn ít nhất một ảnh",
+  "@memoryNeedPhoto": {
+    "description": "Loi khi luu ma chua chon anh"
+  },
+  "memoryAddPhotos": "Thêm ảnh",
+  "@memoryAddPhotos": {
+    "description": "Nut them anh vao ky niem"
+  },
+  "profileSheetTitle": "Sửa thông tin",
+  "@profileSheetTitle": {
+    "description": "Tieu de sheet sua thong tin"
+  },
+  "profileSheetSubtitle": "Thông tin này hiện trên trang chủ của hai người",
+  "@profileSheetSubtitle": {
+    "description": "Phu de sheet sua thong tin"
+  },
+  "profileChangeAvatar": "Đổi ảnh đại diện",
+  "@profileChangeAvatar": {
+    "description": "Nut doi anh dai dien"
+  },
+  "profileFieldName": "Tên",
+  "@profileFieldName": {
+    "description": "Nhan o ten"
+  },
+  "profileFieldNickname": "Nickname",
+  "@profileFieldNickname": {
+    "description": "Nhan o biet danh"
+  },
+  "profileFieldBirthday": "Ngày sinh",
+  "@profileFieldBirthday": {
+    "description": "Nhan dong ngay sinh"
+  },
+  "profileFieldZodiac": "Cung hoàng đạo",
+  "@profileFieldZodiac": {
+    "description": "Nhan dong cung hoang dao"
+  },
+  "profileSaveChanges": "Lưu thay đổi",
+  "@profileSaveChanges": {
+    "description": "Nut luu thay doi"
+  },
+  "counterSheetTitle": "Ngày bên nhau",
+  "@counterSheetTitle": {
+    "description": "Tieu de sheet ngay ben nhau"
+  },
+  "counterSheetSubtitle": "Chọn ngày bắt đầu để app đếm giúp hai người",
+  "@counterSheetSubtitle": {
+    "description": "Phu de sheet ngay ben nhau"
+  },
+  "counterDaysSince": "ngày kể từ {date}",
+  "@counterDaysSince": {
+    "description": "Dong duoi so ngay trong sheet",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "counterFieldStart": "Ngày bắt đầu",
+  "@counterFieldStart": {
+    "description": "Nhan dong ngay bat dau"
+  },
+  "counterFieldLabel": "Nhãn hiển thị",
+  "@counterFieldLabel": {
+    "description": "Nhan dong nhan hien thi"
+  },
+  "counterFieldReminder": "Nhắc kỷ niệm hằng năm",
+  "@counterFieldReminder": {
+    "description": "Nhan dong nhac ky niem"
+  },
+  "settingsTitle": "Cài đặt",
+  "@settingsTitle": {
+    "description": "Tieu de sheet cai dat"
+  },
+  "settingsGeneral": "Chung",
+  "@settingsGeneral": {
+    "description": "Nhom cai dat chung"
+  },
+  "settingsAccount": "Tài khoản",
+  "@settingsAccount": {
+    "description": "Nhom cai dat tai khoan"
+  },
+  "settingsLanguage": "Ngôn ngữ",
+  "@settingsLanguage": {
+    "description": "Dong doi ngon ngu"
+  },
+  "settingsLanguageDescVi": "Đang dùng Tiếng Việt",
+  "@settingsLanguageDescVi": {
+    "description": "Mo ta khi dang dung tieng Viet"
+  },
+  "settingsLanguageDescEn": "Đang dùng Tiếng Anh",
+  "@settingsLanguageDescEn": {
+    "description": "Mo ta khi dang dung tieng Anh"
+  },
+  "settingsNotifications": "Thông báo",
+  "@settingsNotifications": {
+    "description": "Dong bat/tat thong bao"
+  },
+  "settingsWidget": "Widget màn hình chính",
+  "@settingsWidget": {
+    "description": "Dong cai dat widget"
+  },
+  "settingsWidgetDesc": "Ghim ảnh mới nhất ra màn hình chính",
+  "@settingsWidgetDesc": {
+    "description": "Mo ta cai dat widget"
+  },
+  "settingsTheme": "Giao diện tối",
+  "@settingsTheme": {
+    "description": "Dong bat/tat giao dien toi"
+  },
+  "settingsThemeDesc": "Đổi giữa nền sáng và nền tối",
+  "@settingsThemeDesc": {
+    "description": "Mo ta doi giao dien"
+  },
+  "settingsLogout": "Đăng xuất",
+  "@settingsLogout": {
+    "description": "Dong dang xuat"
+  },
+  "settingsOpen": "Cài đặt",
+  "@settingsOpen": {
+    "description": "Nhan tro nang nut mo cai dat"
+  },
+  "zodiacAries": "Cung Bạch Dương",
+  "@zodiacAries": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacTaurus": "Cung Kim Ngưu",
+  "@zodiacTaurus": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacGemini": "Cung Song Tử",
+  "@zodiacGemini": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacCancer": "Cung Cự Giải",
+  "@zodiacCancer": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacLeo": "Cung Sư Tử",
+  "@zodiacLeo": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacVirgo": "Cung Xử Nữ",
+  "@zodiacVirgo": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacLibra": "Cung Thiên Bình",
+  "@zodiacLibra": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacScorpio": "Cung Bọ Cạp",
+  "@zodiacScorpio": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacSagittarius": "Cung Nhân Mã",
+  "@zodiacSagittarius": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacCapricorn": "Cung Ma Kết",
+  "@zodiacCapricorn": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacAquarius": "Cung Bảo Bình",
+  "@zodiacAquarius": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacPisces": "Cung Song Ngư",
+  "@zodiacPisces": {
+    "description": "Cung hoang dao"
+  }
+}

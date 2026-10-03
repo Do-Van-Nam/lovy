@@ -1,0 +1,558 @@
+{
+  "@@locale": "en",
+  "appName": "Lovy",
+  "@appName": {
+    "description": "Ten ung dung"
+  },
+  "commonSave": "Save",
+  "@commonSave": {
+    "description": "Nut luu chung"
+  },
+  "commonDone": "Done",
+  "@commonDone": {
+    "description": "Nut dong/hoan tat"
+  },
+  "commonCancel": "Cancel",
+  "@commonCancel": {
+    "description": "Nut huy"
+  },
+  "commonDelete": "Delete",
+  "@commonDelete": {
+    "description": "Nut xoa"
+  },
+  "commonShare": "Share",
+  "@commonShare": {
+    "description": "Nut chia se"
+  },
+  "commonBack": "Back",
+  "@commonBack": {
+    "description": "Nhan tro nang nut quay lai"
+  },
+  "commonEdit": "Edit",
+  "@commonEdit": {
+    "description": "Nhan tro nang nut sua"
+  },
+  "commonPhotos": "{count} photos",
+  "@commonPhotos": {
+    "description": "So luong anh",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTogether": "together",
+  "@homeTogether": {
+    "description": "Phu de duoi ten hai nguoi o trang chu"
+  },
+  "homeCounterLabel": "Days together",
+  "@homeCounterLabel": {
+    "description": "Nhan the dem ngay o trang chu"
+  },
+  "homeCounterSince": "since {date}",
+  "@homeCounterSince": {
+    "description": "Ngay bat dau duoi so ngay ben nhau",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMilestone": "♥ {years} years — {days} days to go",
+  "@homeMilestone": {
+    "description": "Huy hieu dem nguoc toi ky niem nam",
+    "placeholders": {
+      "years": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "homeMessageHint": "Message {name}…",
+  "@homeMessageHint": {
+    "description": "Goi y o nhan tin o trang chu",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMessageSent": "Sent to {name}",
+  "@homeMessageSent": {
+    "description": "Xac nhan sau khi gui tin nhan",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeReactionSent": "Sent {emoji}",
+  "@homeReactionSent": {
+    "description": "Xac nhan sau khi gui bieu cam",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      }
+    }
+  },
+  "homeAgeLine": "{age} years old · {date}",
+  "@homeAgeLine": {
+    "description": "Tuoi va ngay sinh tren the hai nguoi",
+    "placeholders": {
+      "age": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "homeNotifications": "Notifications",
+  "@homeNotifications": {
+    "description": "Nhan tro nang nut chuong"
+  },
+  "homeNoNotifications": "No new notifications",
+  "@homeNoNotifications": {
+    "description": "Thong bao rong"
+  },
+  "cameraSendTo": "Send to {name}",
+  "@cameraSendTo": {
+    "description": "Chip nguoi nhan tren man hinh chup anh",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraCaptionHint": "Add a caption…",
+  "@cameraCaptionHint": {
+    "description": "Goi y o ghi chu tren anh"
+  },
+  "cameraDefaultCaption": "Missing you 💗",
+  "@cameraDefaultCaption": {
+    "description": "Ghi chu mac dinh tren anh"
+  },
+  "cameraHint": "The photo shows up right on {name} screen",
+  "@cameraHint": {
+    "description": "Chu thich duoi nut chup",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraModePhoto": "Photo",
+  "@cameraModePhoto": {
+    "description": "Che do chup anh"
+  },
+  "cameraModeVideo": "5s video",
+  "@cameraModeVideo": {
+    "description": "Che do quay video"
+  },
+  "cameraFlash": "Flash",
+  "@cameraFlash": {
+    "description": "Nhan tro nang nut flash"
+  },
+  "cameraFlip": "Flip camera",
+  "@cameraFlip": {
+    "description": "Nhan tro nang nut doi camera"
+  },
+  "cameraGallery": "Gallery",
+  "@cameraGallery": {
+    "description": "Nhan tro nang nut mo thu vien"
+  },
+  "cameraClose": "Close",
+  "@cameraClose": {
+    "description": "Nhan tro nang nut dong"
+  },
+  "cameraSent": "Sent to {name}",
+  "@cameraSent": {
+    "description": "Xac nhan sau khi gui anh",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraEmpty": "Pick a photo to send",
+  "@cameraEmpty": {
+    "description": "Trang thai rong khi chua chon anh"
+  },
+  "cameraPermissionDenied": "Lovy can't use the camera yet. Turn on camera access in Settings.",
+  "@cameraPermissionDenied": {
+    "description": "Shown when camera permission was denied"
+  },
+  "cameraUnavailable": "Couldn't open the camera on this device",
+  "@cameraUnavailable": {
+    "description": "Shown when the camera fails to start"
+  },
+  "cameraFlashUnavailable": "This camera has no flash",
+  "@cameraFlashUnavailable": {
+    "description": "Shown when the current lens doesn't support flash"
+  },
+  "cameraCaptureFailed": "Couldn't take the photo, try again",
+  "@cameraCaptureFailed": {
+    "description": "Shown when capturing a photo fails"
+  },
+  "onboardWelcomeTitle": "Welcome to Lovy",
+  "@onboardWelcomeTitle": {
+    "description": "Onboarding welcome step title"
+  },
+  "onboardWelcomeBody": "A home for every day you spend together — your photos and memories, just for two.",
+  "@onboardWelcomeBody": {
+    "description": "Text under the welcome title"
+  },
+  "onboardStart": "Get started",
+  "@onboardStart": {
+    "description": "Button on the welcome step"
+  },
+  "onboardNext": "Continue",
+  "@onboardNext": {
+    "description": "Button to the next onboarding step"
+  },
+  "onboardFinish": "Finish",
+  "@onboardFinish": {
+    "description": "Button that completes onboarding"
+  },
+  "onboardSinceTitle": "When did your love story begin?",
+  "@onboardSinceTitle": {
+    "description": "Title of the start-date step"
+  },
+  "onboardSinceBody": "Lovy will count every day together from then on.",
+  "@onboardSinceBody": {
+    "description": "Text on the start-date step"
+  },
+  "onboardSincePick": "Pick a date",
+  "@onboardSincePick": {
+    "description": "Date card text before a date is chosen"
+  },
+  "onboardSinceDays": "{count} days together",
+  "@onboardSinceDays": {
+    "description": "Days together since the chosen date",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardCoupleTitle": "Tell us about you two",
+  "@onboardCoupleTitle": {
+    "description": "Title of the couple info step"
+  },
+  "onboardCoupleBody": "Names, nicknames and birthdays show up on your home screen.",
+  "@onboardCoupleBody": {
+    "description": "Text on the couple info step"
+  },
+  "onboardHim": "Him",
+  "@onboardHim": {
+    "description": "Header of the male partner's section"
+  },
+  "onboardHer": "Her",
+  "@onboardHer": {
+    "description": "Header of the female partner's section"
+  },
+  "onboardAddAvatar": "Add a photo",
+  "@onboardAddAvatar": {
+    "description": "Adds an avatar when none is set"
+  },
+  "onboardBirthdayPick": "Pick a birthday",
+  "@onboardBirthdayPick": {
+    "description": "Birthday field hint before a date is chosen"
+  },
+  "onboardNameRequired": "Enter a name",
+  "@onboardNameRequired": {
+    "description": "Error for an empty name"
+  },
+  "onboardBirthdayRequired": "Pick a birthday",
+  "@onboardBirthdayRequired": {
+    "description": "Error for a missing birthday"
+  },
+  "onboardCoupleIncomplete": "Add both names and birthdays to continue",
+  "@onboardCoupleIncomplete": {
+    "description": "Summary error when the couple info is incomplete"
+  },
+  "memoriesTitle": "Memories",
+  "@memoriesTitle": {
+    "description": "Tieu de man hinh ky niem"
+  },
+  "memoriesMoments": "{count} moments",
+  "@memoriesMoments": {
+    "description": "So khoanh khac duoi tieu de",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "memoriesTabGrid": "Grid",
+  "@memoriesTabGrid": {
+    "description": "Tab luoi anh"
+  },
+  "memoriesTabCalendar": "Calendar",
+  "@memoriesTabCalendar": {
+    "description": "Tab lich"
+  },
+  "memoriesCreate": "New memory",
+  "@memoriesCreate": {
+    "description": "Nhan tro nang nut tao ky niem"
+  },
+  "memoriesStatPhotos": "photos",
+  "@memoriesStatPhotos": {
+    "description": "Don vi anh tren thanh thong ke"
+  },
+  "memoriesStatMonths": "months",
+  "@memoriesStatMonths": {
+    "description": "Don vi thang tren thanh thong ke"
+  },
+  "memoriesEmptyTitle": "No memories yet",
+  "@memoriesEmptyTitle": {
+    "description": "Tieu de trang thai rong"
+  },
+  "memoriesEmptyDesc": "Take a photo or create your first memory together.",
+  "@memoriesEmptyDesc": {
+    "description": "Mo ta trang thai rong"
+  },
+  "memoriesPhotoBy": "{names} · {count} photos",
+  "@memoriesPhotoBy": {
+    "description": "Dong tac gia va so anh",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "memoriesDayPick": "Memories on this day",
+  "@memoriesDayPick": {
+    "description": "Tieu de sheet chon ky niem khi mot ngay co nhieu ky niem"
+  },
+  "memoryDetailTitle": "Memory",
+  "@memoryDetailTitle": {
+    "description": "Tieu de man hinh chi tiet"
+  },
+  "memoryEditTitle": "Edit memory",
+  "@memoryEditTitle": {
+    "description": "Tieu de man hinh sua"
+  },
+  "memoryCreateTitle": "New memory",
+  "@memoryCreateTitle": {
+    "description": "Tieu de man hinh tao moi"
+  },
+  "memoryFieldName": "Memory name",
+  "@memoryFieldName": {
+    "description": "Nhan o ten ky niem"
+  },
+  "memoryFieldNote": "Note",
+  "@memoryFieldNote": {
+    "description": "Nhan o ghi chu"
+  },
+  "memoryFieldDate": "Date",
+  "@memoryFieldDate": {
+    "description": "Nhan dong chon ngay"
+  },
+  "memoryFieldPhotos": "Selected photos",
+  "@memoryFieldPhotos": {
+    "description": "Nhan dong anh da chon"
+  },
+  "memoryChangeCover": "Change cover",
+  "@memoryChangeCover": {
+    "description": "Nut doi anh bia"
+  },
+  "memorySave": "Save memory",
+  "@memorySave": {
+    "description": "Nut luu ky niem"
+  },
+  "memoryDelete": "Delete memory",
+  "@memoryDelete": {
+    "description": "Nut xoa ky niem"
+  },
+  "memoryDeleteConfirm": "Delete this memory?",
+  "@memoryDeleteConfirm": {
+    "description": "Tieu de hop thoai xac nhan xoa"
+  },
+  "memoryDeleteConfirmDesc": "Its photos and note will be permanently removed.",
+  "@memoryDeleteConfirmDesc": {
+    "description": "Mo ta hop thoai xac nhan xoa"
+  },
+  "memoryNoteHint": "What made that day special?",
+  "@memoryNoteHint": {
+    "description": "Goi y o ghi chu"
+  },
+  "memoryNameHint": "Name this memory",
+  "@memoryNameHint": {
+    "description": "Goi y o ten ky niem"
+  },
+  "memoryNeedPhoto": "Pick at least one photo",
+  "@memoryNeedPhoto": {
+    "description": "Loi khi luu ma chua chon anh"
+  },
+  "memoryAddPhotos": "Add photos",
+  "@memoryAddPhotos": {
+    "description": "Nut them anh vao ky niem"
+  },
+  "profileSheetTitle": "Edit profile",
+  "@profileSheetTitle": {
+    "description": "Tieu de sheet sua thong tin"
+  },
+  "profileSheetSubtitle": "This shows on your shared home screen",
+  "@profileSheetSubtitle": {
+    "description": "Phu de sheet sua thong tin"
+  },
+  "profileChangeAvatar": "Change photo",
+  "@profileChangeAvatar": {
+    "description": "Nut doi anh dai dien"
+  },
+  "profileFieldName": "Name",
+  "@profileFieldName": {
+    "description": "Nhan o ten"
+  },
+  "profileFieldNickname": "Nickname",
+  "@profileFieldNickname": {
+    "description": "Nhan o biet danh"
+  },
+  "profileFieldBirthday": "Birthday",
+  "@profileFieldBirthday": {
+    "description": "Nhan dong ngay sinh"
+  },
+  "profileFieldZodiac": "Star sign",
+  "@profileFieldZodiac": {
+    "description": "Nhan dong cung hoang dao"
+  },
+  "profileSaveChanges": "Save changes",
+  "@profileSaveChanges": {
+    "description": "Nut luu thay doi"
+  },
+  "counterSheetTitle": "Days together",
+  "@counterSheetTitle": {
+    "description": "Tieu de sheet ngay ben nhau"
+  },
+  "counterSheetSubtitle": "Pick your start date and Lovy counts the days",
+  "@counterSheetSubtitle": {
+    "description": "Phu de sheet ngay ben nhau"
+  },
+  "counterDaysSince": "days since {date}",
+  "@counterDaysSince": {
+    "description": "Dong duoi so ngay trong sheet",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "counterFieldStart": "Start date",
+  "@counterFieldStart": {
+    "description": "Nhan dong ngay bat dau"
+  },
+  "counterFieldLabel": "Display label",
+  "@counterFieldLabel": {
+    "description": "Nhan dong nhan hien thi"
+  },
+  "counterFieldReminder": "Yearly anniversary reminder",
+  "@counterFieldReminder": {
+    "description": "Nhan dong nhac ky niem"
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Tieu de sheet cai dat"
+  },
+  "settingsGeneral": "General",
+  "@settingsGeneral": {
+    "description": "Nhom cai dat chung"
+  },
+  "settingsAccount": "Account",
+  "@settingsAccount": {
+    "description": "Nhom cai dat tai khoan"
+  },
+  "settingsLanguage": "Language",
+  "@settingsLanguage": {
+    "description": "Dong doi ngon ngu"
+  },
+  "settingsLanguageDescVi": "Vietnamese is on",
+  "@settingsLanguageDescVi": {
+    "description": "Mo ta khi dang dung tieng Viet"
+  },
+  "settingsLanguageDescEn": "English is on",
+  "@settingsLanguageDescEn": {
+    "description": "Mo ta khi dang dung tieng Anh"
+  },
+  "settingsNotifications": "Notifications",
+  "@settingsNotifications": {
+    "description": "Dong bat/tat thong bao"
+  },
+  "settingsWidget": "Home screen widget",
+  "@settingsWidget": {
+    "description": "Dong cai dat widget"
+  },
+  "settingsWidgetDesc": "Pin the newest photo to your home screen",
+  "@settingsWidgetDesc": {
+    "description": "Mo ta cai dat widget"
+  },
+  "settingsTheme": "Dark mode",
+  "@settingsTheme": {
+    "description": "Dong bat/tat giao dien toi"
+  },
+  "settingsThemeDesc": "Switch between the light and dark look",
+  "@settingsThemeDesc": {
+    "description": "Mo ta doi giao dien"
+  },
+  "settingsLogout": "Log out",
+  "@settingsLogout": {
+    "description": "Dong dang xuat"
+  },
+  "settingsOpen": "Settings",
+  "@settingsOpen": {
+    "description": "Nhan tro nang nut mo cai dat"
+  },
+  "zodiacAries": "Aries",
+  "@zodiacAries": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacTaurus": "Taurus",
+  "@zodiacTaurus": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacGemini": "Gemini",
+  "@zodiacGemini": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacCancer": "Cancer",
+  "@zodiacCancer": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacLeo": "Leo",
+  "@zodiacLeo": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacVirgo": "Virgo",
+  "@zodiacVirgo": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacLibra": "Libra",
+  "@zodiacLibra": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacScorpio": "Scorpio",
+  "@zodiacScorpio": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacSagittarius": "Sagittarius",
+  "@zodiacSagittarius": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacCapricorn": "Capricorn",
+  "@zodiacCapricorn": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacAquarius": "Aquarius",
+  "@zodiacAquarius": {
+    "description": "Cung hoang dao"
+  },
+  "zodiacPisces": "Pisces",
+  "@zodiacPisces": {
+    "description": "Cung hoang dao"
+  }
+}
