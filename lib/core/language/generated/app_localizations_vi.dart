@@ -400,4 +400,283 @@ class LVi extends L {
 
   @override
   String get zodiacPisces => 'Cung Song Ngư';
+
+  @override
+  String get commonRetry => 'Thử lại';
+
+  @override
+  String get errorGeneric => 'Có lỗi xảy ra, thử lại sau nhé.';
+
+  @override
+  String get errorNetwork =>
+      'Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại nhé.';
+
+  @override
+  String get errorSessionExpired =>
+      'Phiên đăng nhập đã hết hạn, đăng nhập lại nhé.';
+
+  @override
+  String get errorRateLimited =>
+      'Bạn thao tác hơi nhanh, đợi một chút rồi thử lại nhé.';
+
+  @override
+  String get errorPhotoTooLarge => 'Ảnh quá lớn (tối đa 15 MB).';
+
+  @override
+  String get errorInvalidInput => 'Thông tin chưa hợp lệ, kiểm tra lại nhé.';
+
+  @override
+  String get authTitle => 'Lưu giữ từng ngày bên nhau';
+
+  @override
+  String get authSubtitle =>
+      'Đăng nhập để cùng người ấy lưu kỷ niệm trên mọi thiết bị.';
+
+  @override
+  String get authWithGoogle => 'Tiếp tục với Google';
+
+  @override
+  String get authWithFacebook => 'Tiếp tục với Facebook';
+
+  @override
+  String get authWithEmail => 'Dùng email';
+
+  @override
+  String get authEmailSignInTitle => 'Đăng nhập';
+
+  @override
+  String get authEmailSignUpTitle => 'Tạo tài khoản';
+
+  @override
+  String get authFieldEmail => 'Email';
+
+  @override
+  String get authFieldEmailHint => 'ban@email.com';
+
+  @override
+  String get authFieldPassword => 'Mật khẩu';
+
+  @override
+  String get authSignIn => 'Đăng nhập';
+
+  @override
+  String get authSignUp => 'Đăng ký';
+
+  @override
+  String get authForgotPassword => 'Quên mật khẩu?';
+
+  @override
+  String get authNoAccount => 'Chưa có tài khoản? Đăng ký';
+
+  @override
+  String get authHaveAccount => 'Đã có tài khoản? Đăng nhập';
+
+  @override
+  String get authResetTitle => 'Đặt lại mật khẩu';
+
+  @override
+  String get authResetSubtitle =>
+      'Nhập email, Lovy sẽ gửi link đặt lại mật khẩu.';
+
+  @override
+  String get authResetSend => 'Gửi link';
+
+  @override
+  String authResetSent(String email) {
+    return 'Đã gửi link đặt lại mật khẩu tới $email.';
+  }
+
+  @override
+  String get authVerifyTitle => 'Xác minh email';
+
+  @override
+  String authVerifySubtitle(String email) {
+    return 'Lovy đã gửi link xác minh tới $email. Mở link rồi quay lại đây nhé.';
+  }
+
+  @override
+  String get authVerifyDone => 'Mình đã xác minh';
+
+  @override
+  String get authVerifyResend => 'Gửi lại email';
+
+  @override
+  String get authVerifyResent => 'Đã gửi lại email xác minh.';
+
+  @override
+  String get authEmailNotVerified =>
+      'Email chưa được xác minh. Mở link trong hộp thư rồi thử lại nhé.';
+
+  @override
+  String get authErrorWrongCredentials => 'Email hoặc mật khẩu không đúng.';
+
+  @override
+  String get authErrorInvalidEmail => 'Email chưa đúng định dạng.';
+
+  @override
+  String get authErrorPasswordRequired => 'Nhập mật khẩu nhé.';
+
+  @override
+  String get authErrorWeakPassword => 'Mật khẩu cần ít nhất 6 ký tự.';
+
+  @override
+  String get authErrorEmailInUse =>
+      'Email này đã có tài khoản, đăng nhập thay vì đăng ký nhé.';
+
+  @override
+  String get authErrorUserDisabled => 'Tài khoản này đã bị khóa.';
+
+  @override
+  String get authErrorProviderDisabled => 'Cách đăng nhập này chưa được bật.';
+
+  @override
+  String get authErrorAccountExists =>
+      'Email này đã đăng nhập bằng cách khác. Dùng lại cách đó nhé.';
+
+  @override
+  String get authErrorSignInFailed =>
+      'Đăng nhập không thành công, thử lại nhé.';
+
+  @override
+  String get onboardHaveCode => 'Người ấy đã có Lovy? Nhập mã';
+
+  @override
+  String get onboardThisIsMe => 'Là tôi';
+
+  @override
+  String get onboardMarkAsMe => 'Đây là tôi';
+
+  @override
+  String get coupleSection => 'Kết nối';
+
+  @override
+  String get coupleSectionFootnote =>
+      'Gửi mã cho người ấy để cùng xem và thêm kỷ niệm.';
+
+  @override
+  String get coupleYourCode => 'Mã của bạn';
+
+  @override
+  String get coupleYourCodeDesc => 'Chạm để sao chép';
+
+  @override
+  String get coupleCodeCopied => 'Đã sao chép mã.';
+
+  @override
+  String get coupleShareCode => 'Chia sẻ mã';
+
+  @override
+  String coupleShareMessage(String code) {
+    return 'Cùng mình lưu kỷ niệm trên Lovy nhé! Mở app và nhập mã: $code';
+  }
+
+  @override
+  String get coupleEnterCode => 'Nhập mã của người ấy';
+
+  @override
+  String get coupleEnterCodeDesc => 'Liên kết với couple mà người ấy đã tạo';
+
+  @override
+  String get coupleNewCode => 'Tạo mã mới';
+
+  @override
+  String couplePairedWith(String name) {
+    return 'Đã kết nối với $name';
+  }
+
+  @override
+  String get couplePairedDesc => 'Hai bạn cùng xem và thêm kỷ niệm';
+
+  @override
+  String coupleJoined(String name) {
+    return 'Đã kết nối với $name!';
+  }
+
+  @override
+  String get coupleUnlink => 'Hủy kết nối';
+
+  @override
+  String get coupleUnlinkTitle => 'Hủy kết nối?';
+
+  @override
+  String coupleUnlinkBody(String name) {
+    return 'Bạn sẽ không còn thấy kỷ niệm chung với $name. Kỷ niệm vẫn ở lại với người ấy.';
+  }
+
+  @override
+  String get coupleReset => 'Thiết lập lại từ đầu';
+
+  @override
+  String get coupleResetTitle => 'Thiết lập lại?';
+
+  @override
+  String get coupleResetBody =>
+      'Hồ sơ hai bạn và mọi kỷ niệm sẽ bị xóa vĩnh viễn.';
+
+  @override
+  String get coupleJoinTitle => 'Nhập mã của người ấy';
+
+  @override
+  String get coupleJoinSubtitle =>
+      'Mã gồm 8 ký tự, nằm trong Cài đặt của người ấy.';
+
+  @override
+  String get coupleJoinHint => 'Chữ và số, không phân biệt hoa thường';
+
+  @override
+  String get coupleJoinAction => 'Kết nối';
+
+  @override
+  String get coupleJoinReplaceTitle => 'Thay hồ sơ hiện tại?';
+
+  @override
+  String coupleJoinReplaceBody(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'Hồ sơ bạn đã tạo và $count kỷ niệm trong đó sẽ bị xóa, thay bằng hồ sơ của người ấy.',
+      zero: 'Hồ sơ bạn đã tạo sẽ được thay bằng hồ sơ của người ấy.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get coupleJoinReplaceConfirm => 'Thay và kết nối';
+
+  @override
+  String get coupleErrorCodeInvalid => 'Mã không đúng hoặc đã hết hạn.';
+
+  @override
+  String get coupleErrorFull => 'Couple này đã đủ hai người.';
+
+  @override
+  String get coupleErrorAlreadyPaired =>
+      'Bạn đang kết nối với người khác. Hủy kết nối trước nhé.';
+
+  @override
+  String get coupleErrorNotFound => 'Không tìm thấy hồ sơ couple.';
+
+  @override
+  String get memoryErrorNotFound => 'Kỷ niệm này không còn nữa.';
+
+  @override
+  String settingsSignedInWith(String provider) {
+    String _temp0 = intl.Intl.selectLogic(provider, {
+      'google': 'Google',
+      'facebook': 'Facebook',
+      'other': 'email',
+    });
+    return 'Đăng nhập bằng $_temp0';
+  }
+
+  @override
+  String get settingsDeleteAccount => 'Xóa tài khoản';
+
+  @override
+  String get settingsDeleteAccountTitle => 'Xóa tài khoản?';
+
+  @override
+  String get settingsDeleteAccountBody =>
+      'Tài khoản sẽ bị xóa vĩnh viễn. Nếu bạn đang ở một mình trong couple, mọi kỷ niệm cũng bị xóa.';
 }

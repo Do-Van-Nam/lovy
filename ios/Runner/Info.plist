@@ -71,13 +71,43 @@
 		<key>LSApplicationQueriesSchemes</key>
 		<array>
 			<string>tel</string>
+			<string>fbapi</string>
+			<string>fb-messenger-share-api</string>
 		</array>
-		<!-- google sign in -->
-		<key>CFBundleTypeRole</key>
-		<string>Editor</string>
-		<key>CFBundleURLSchemes</key>
+		<!-- Google Sign-In: CLIENT_ID / REVERSED_CLIENT_ID from GoogleService-Info.plist.
+		     Facebook Login: app id and client token from developers.facebook.com. -->
+		<key>GIDClientID</key>
+		<string>1045412276091-qqle6870btls5brmupdmab5uurrhdo6b.apps.googleusercontent.com</string>
+		<key>CFBundleURLTypes</key>
 		<array>
-			<string>com.googleusercontent.apps.YOUR-CLIENT-ID</string>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>com.googleusercontent.apps.1045412276091-qqle6870btls5brmupdmab5uurrhdo6b</string>
+				</array>
+			</dict>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>fb1427823802495822</string>
+				</array>
+			</dict>
 		</array>
+		<key>FacebookAppID</key>
+		<string>1427823802495822</string>
+		<key>FacebookClientToken</key>
+		<string>0ae2d9c12f4660607cd6e7e66a8e7d37</string>
+		<key>FacebookDisplayName</key>
+		<string>Lovy</string>
+		<!-- Debug builds reach the local API over plain HTTP. -->
+		<key>NSAppTransportSecurity</key>
+		<dict>
+			<key>NSAllowsLocalNetworking</key>
+			<true/>
+		</dict>
 	</dict>
 </plist>

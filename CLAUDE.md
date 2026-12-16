@@ -69,11 +69,11 @@ If codegen ever is introduced, these rules apply from that point on:
 
 ```
 lib/
-├── main.dart          # opens SharedPreferences, installs ProviderScope
+├── main.dart          # Firebase.initializeApp, SharedPreferences, ProviderScope
 ├── app.dart           # MaterialApp.router + theme/locale/ScreenUtil
-├── core/              # router, theme tokens, extensions, utils
-├── data/              # models + SharedPreferences repository (with seed data)
-├── features/          # home, camera, memories, memory, settings, shell
+├── core/              # router, theme tokens, extensions, utils, network (Dio API client)
+├── data/              # models + API repositories (auth, couple, memories, uploads)
+├── features/          # auth, couple, home, camera, memories, memory, onboard, settings, shell
 └── shared/widgets/    # design system (ds/) and LovyImage
 ```
 
@@ -92,8 +92,34 @@ screens there rather than hardcoding path strings.
 
 Riverpod throughout — no BLoC, no GetIt, no `setState` for anything that
 outlives a single widget. `ref.watch()` to read reactively,
-`ref.read(x.notifier).method()` to act. Persisted state goes through
-`LovyRepository`, which serializes to `SharedPreferences` as JSON.
+`ref.read(x.notifier).method()` to act. Couple, memories and the account
+live on the Lovy API (`D:\lovy-backend`, contract in its `docs/API.md` /
+`docs/API_SUMMARY.md`); only UI prefs (theme, locale) stay in
+`SharedPreferences`.
+
+### Backend & auth
+
+- Sign-in: Firebase Auth (Google, Facebook, email/password — project
+  `lovy-78a5a`) → `POST /auth/firebase` trades the Firebase ID token for an
+  API session (15-min access JWT + rotating refresh token, kept in
+  `flutter_secure_storage` by `TokenStore`). `ApiClient` adds the bearer,
+  refreshes once (single-flight) and maps Problem Details to `ApiException`;
+  show errors with `errorMessage(l10n, e)`.
+- Dio interceptors live in `core/network/interceptors/`, in this order: auth,
+  error, logging. Logging is debug-only and masks credentials; add new secret
+  field names to `LoggingInterceptor._secretKeys`.
+- Environment: `--dart-define=APP_ENV=dev|prod`; default is prod in release
+  builds, dev otherwise. Dev is the local API (`10.0.2.2:4000` on Android,
+  `localhost` elsewhere). `--dart-define=API_BASE_URL=…/api/v1` overrides both.
+- Splash: restore session → `/login` | `/onboard` (no couple) | home.
+  Signing out (or a refused refresh) redirects to `/login`.
+- Photos: local paths are uploaded through `UploadRepository` (presigned
+  PUT) before a memory/partner is saved; the API returns presigned URLs and
+  `photoKeys`. `LovyImage` caches remote URLs by path (query stripped).
+- Couple link: Settings → "Kết nối" shows the invite code (copy/share) or
+  "Nhập mã của người ấy" (`JoinCoupleSheet`); joining while holding a solo
+  couple sends `replaceCurrent: true` after a confirmation. Onboarding's
+  welcome step can join with a code instead of creating a couple.
 
 Key providers are listed in the README's State table.
 
@@ -138,10 +164,8 @@ structure, and the `.dc.html` the screen layouts and the couple's seed data.
 When porting a component, keep the CSS class it came from in a doc comment
 (e.g. `/// \`.lk-chip\` tones.`) so the mapping stays traceable.
 
-## Seed data
+## Demo assets
 
-First run loads the couple and memories from the design document (Đức Minh
-& Ngọc Lan, together since 01.03.2023) out of
-`lib/data/repositories/lovy_repository.dart`. The photos in
-`assets/images/demo/` are generated stand-ins, not the design's original
-photography — replace them freely.
+`assets/images/demo/` holds generated stand-in photos from the design
+period; the app no longer seeds data from them (everything comes from the
+API).

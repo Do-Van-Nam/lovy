@@ -810,6 +810,480 @@ abstract class L {
   /// In vi, this message translates to:
   /// **'Cung Song Ngư'**
   String get zodiacPisces;
+
+  /// Nut thu lai sau loi
+  ///
+  /// In vi, this message translates to:
+  /// **'Thử lại'**
+  String get commonRetry;
+
+  /// Loi chung
+  ///
+  /// In vi, this message translates to:
+  /// **'Có lỗi xảy ra, thử lại sau nhé.'**
+  String get errorGeneric;
+
+  /// Loi mang
+  ///
+  /// In vi, this message translates to:
+  /// **'Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại nhé.'**
+  String get errorNetwork;
+
+  /// Phien dang nhap het han
+  ///
+  /// In vi, this message translates to:
+  /// **'Phiên đăng nhập đã hết hạn, đăng nhập lại nhé.'**
+  String get errorSessionExpired;
+
+  /// Bi gioi han tan suat
+  ///
+  /// In vi, this message translates to:
+  /// **'Bạn thao tác hơi nhanh, đợi một chút rồi thử lại nhé.'**
+  String get errorRateLimited;
+
+  /// Anh vuot dung luong
+  ///
+  /// In vi, this message translates to:
+  /// **'Ảnh quá lớn (tối đa 15 MB).'**
+  String get errorPhotoTooLarge;
+
+  /// Du lieu khong hop le
+  ///
+  /// In vi, this message translates to:
+  /// **'Thông tin chưa hợp lệ, kiểm tra lại nhé.'**
+  String get errorInvalidInput;
+
+  /// Tieu de man dang nhap
+  ///
+  /// In vi, this message translates to:
+  /// **'Lưu giữ từng ngày bên nhau'**
+  String get authTitle;
+
+  /// Phu de man dang nhap
+  ///
+  /// In vi, this message translates to:
+  /// **'Đăng nhập để cùng người ấy lưu kỷ niệm trên mọi thiết bị.'**
+  String get authSubtitle;
+
+  /// Nut dang nhap Google
+  ///
+  /// In vi, this message translates to:
+  /// **'Tiếp tục với Google'**
+  String get authWithGoogle;
+
+  /// Nut dang nhap Facebook
+  ///
+  /// In vi, this message translates to:
+  /// **'Tiếp tục với Facebook'**
+  String get authWithFacebook;
+
+  /// Nut dang nhap bang email
+  ///
+  /// In vi, this message translates to:
+  /// **'Dùng email'**
+  String get authWithEmail;
+
+  /// Tieu de sheet dang nhap email
+  ///
+  /// In vi, this message translates to:
+  /// **'Đăng nhập'**
+  String get authEmailSignInTitle;
+
+  /// Tieu de sheet dang ky email
+  ///
+  /// In vi, this message translates to:
+  /// **'Tạo tài khoản'**
+  String get authEmailSignUpTitle;
+
+  /// Nhan o email
+  ///
+  /// In vi, this message translates to:
+  /// **'Email'**
+  String get authFieldEmail;
+
+  /// Goi y o email
+  ///
+  /// In vi, this message translates to:
+  /// **'ban@email.com'**
+  String get authFieldEmailHint;
+
+  /// Nhan o mat khau
+  ///
+  /// In vi, this message translates to:
+  /// **'Mật khẩu'**
+  String get authFieldPassword;
+
+  /// Nut dang nhap
+  ///
+  /// In vi, this message translates to:
+  /// **'Đăng nhập'**
+  String get authSignIn;
+
+  /// Nut dang ky
+  ///
+  /// In vi, this message translates to:
+  /// **'Đăng ký'**
+  String get authSignUp;
+
+  /// Link quen mat khau
+  ///
+  /// In vi, this message translates to:
+  /// **'Quên mật khẩu?'**
+  String get authForgotPassword;
+
+  /// Link chuyen sang dang ky
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có tài khoản? Đăng ký'**
+  String get authNoAccount;
+
+  /// Link chuyen sang dang nhap
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã có tài khoản? Đăng nhập'**
+  String get authHaveAccount;
+
+  /// Tieu de quen mat khau
+  ///
+  /// In vi, this message translates to:
+  /// **'Đặt lại mật khẩu'**
+  String get authResetTitle;
+
+  /// Phu de quen mat khau
+  ///
+  /// In vi, this message translates to:
+  /// **'Nhập email, Lovy sẽ gửi link đặt lại mật khẩu.'**
+  String get authResetSubtitle;
+
+  /// Nut gui link dat lai
+  ///
+  /// In vi, this message translates to:
+  /// **'Gửi link'**
+  String get authResetSend;
+
+  /// Thong bao da gui link dat lai
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã gửi link đặt lại mật khẩu tới {email}.'**
+  String authResetSent(String email);
+
+  /// Tieu de xac minh email
+  ///
+  /// In vi, this message translates to:
+  /// **'Xác minh email'**
+  String get authVerifyTitle;
+
+  /// Phu de xac minh email
+  ///
+  /// In vi, this message translates to:
+  /// **'Lovy đã gửi link xác minh tới {email}. Mở link rồi quay lại đây nhé.'**
+  String authVerifySubtitle(String email);
+
+  /// Nut da xac minh
+  ///
+  /// In vi, this message translates to:
+  /// **'Mình đã xác minh'**
+  String get authVerifyDone;
+
+  /// Nut gui lai email xac minh
+  ///
+  /// In vi, this message translates to:
+  /// **'Gửi lại email'**
+  String get authVerifyResend;
+
+  /// Thong bao da gui lai
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã gửi lại email xác minh.'**
+  String get authVerifyResent;
+
+  /// Loi email chua xac minh
+  ///
+  /// In vi, this message translates to:
+  /// **'Email chưa được xác minh. Mở link trong hộp thư rồi thử lại nhé.'**
+  String get authEmailNotVerified;
+
+  /// Sai thong tin dang nhap
+  ///
+  /// In vi, this message translates to:
+  /// **'Email hoặc mật khẩu không đúng.'**
+  String get authErrorWrongCredentials;
+
+  /// Email sai dinh dang
+  ///
+  /// In vi, this message translates to:
+  /// **'Email chưa đúng định dạng.'**
+  String get authErrorInvalidEmail;
+
+  /// Thieu mat khau
+  ///
+  /// In vi, this message translates to:
+  /// **'Nhập mật khẩu nhé.'**
+  String get authErrorPasswordRequired;
+
+  /// Mat khau yeu
+  ///
+  /// In vi, this message translates to:
+  /// **'Mật khẩu cần ít nhất 6 ký tự.'**
+  String get authErrorWeakPassword;
+
+  /// Email da duoc dung
+  ///
+  /// In vi, this message translates to:
+  /// **'Email này đã có tài khoản, đăng nhập thay vì đăng ký nhé.'**
+  String get authErrorEmailInUse;
+
+  /// Tai khoan bi khoa
+  ///
+  /// In vi, this message translates to:
+  /// **'Tài khoản này đã bị khóa.'**
+  String get authErrorUserDisabled;
+
+  /// Phuong thuc dang nhap chua bat
+  ///
+  /// In vi, this message translates to:
+  /// **'Cách đăng nhập này chưa được bật.'**
+  String get authErrorProviderDisabled;
+
+  /// Email da dung voi provider khac
+  ///
+  /// In vi, this message translates to:
+  /// **'Email này đã đăng nhập bằng cách khác. Dùng lại cách đó nhé.'**
+  String get authErrorAccountExists;
+
+  /// Dang nhap that bai
+  ///
+  /// In vi, this message translates to:
+  /// **'Đăng nhập không thành công, thử lại nhé.'**
+  String get authErrorSignInFailed;
+
+  /// Nut nhap ma o buoc chao mung
+  ///
+  /// In vi, this message translates to:
+  /// **'Người ấy đã có Lovy? Nhập mã'**
+  String get onboardHaveCode;
+
+  /// Chip danh dau ho so cua minh
+  ///
+  /// In vi, this message translates to:
+  /// **'Là tôi'**
+  String get onboardThisIsMe;
+
+  /// Chip chon ho so cua minh
+  ///
+  /// In vi, this message translates to:
+  /// **'Đây là tôi'**
+  String get onboardMarkAsMe;
+
+  /// Tieu de muc ket noi trong cai dat
+  ///
+  /// In vi, this message translates to:
+  /// **'Kết nối'**
+  String get coupleSection;
+
+  /// Chu thich muc ket noi
+  ///
+  /// In vi, this message translates to:
+  /// **'Gửi mã cho người ấy để cùng xem và thêm kỷ niệm.'**
+  String get coupleSectionFootnote;
+
+  /// Dong ma moi
+  ///
+  /// In vi, this message translates to:
+  /// **'Mã của bạn'**
+  String get coupleYourCode;
+
+  /// Mo ta dong ma moi
+  ///
+  /// In vi, this message translates to:
+  /// **'Chạm để sao chép'**
+  String get coupleYourCodeDesc;
+
+  /// Thong bao da chep ma
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã sao chép mã.'**
+  String get coupleCodeCopied;
+
+  /// Dong chia se ma
+  ///
+  /// In vi, this message translates to:
+  /// **'Chia sẻ mã'**
+  String get coupleShareCode;
+
+  /// Tin nhan chia se ma
+  ///
+  /// In vi, this message translates to:
+  /// **'Cùng mình lưu kỷ niệm trên Lovy nhé! Mở app và nhập mã: {code}'**
+  String coupleShareMessage(String code);
+
+  /// Dong nhap ma
+  ///
+  /// In vi, this message translates to:
+  /// **'Nhập mã của người ấy'**
+  String get coupleEnterCode;
+
+  /// Mo ta dong nhap ma
+  ///
+  /// In vi, this message translates to:
+  /// **'Liên kết với couple mà người ấy đã tạo'**
+  String get coupleEnterCodeDesc;
+
+  /// Dong tao ma moi
+  ///
+  /// In vi, this message translates to:
+  /// **'Tạo mã mới'**
+  String get coupleNewCode;
+
+  /// Dong da ket noi
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã kết nối với {name}'**
+  String couplePairedWith(String name);
+
+  /// Mo ta da ket noi
+  ///
+  /// In vi, this message translates to:
+  /// **'Hai bạn cùng xem và thêm kỷ niệm'**
+  String get couplePairedDesc;
+
+  /// Thong bao ket noi thanh cong
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã kết nối với {name}!'**
+  String coupleJoined(String name);
+
+  /// Dong huy ket noi
+  ///
+  /// In vi, this message translates to:
+  /// **'Hủy kết nối'**
+  String get coupleUnlink;
+
+  /// Tieu de xac nhan huy ket noi
+  ///
+  /// In vi, this message translates to:
+  /// **'Hủy kết nối?'**
+  String get coupleUnlinkTitle;
+
+  /// Noi dung xac nhan huy ket noi
+  ///
+  /// In vi, this message translates to:
+  /// **'Bạn sẽ không còn thấy kỷ niệm chung với {name}. Kỷ niệm vẫn ở lại với người ấy.'**
+  String coupleUnlinkBody(String name);
+
+  /// Dong thiet lap lai
+  ///
+  /// In vi, this message translates to:
+  /// **'Thiết lập lại từ đầu'**
+  String get coupleReset;
+
+  /// Tieu de xac nhan thiet lap lai
+  ///
+  /// In vi, this message translates to:
+  /// **'Thiết lập lại?'**
+  String get coupleResetTitle;
+
+  /// Noi dung xac nhan thiet lap lai
+  ///
+  /// In vi, this message translates to:
+  /// **'Hồ sơ hai bạn và mọi kỷ niệm sẽ bị xóa vĩnh viễn.'**
+  String get coupleResetBody;
+
+  /// Tieu de sheet nhap ma
+  ///
+  /// In vi, this message translates to:
+  /// **'Nhập mã của người ấy'**
+  String get coupleJoinTitle;
+
+  /// Phu de sheet nhap ma
+  ///
+  /// In vi, this message translates to:
+  /// **'Mã gồm 8 ký tự, nằm trong Cài đặt của người ấy.'**
+  String get coupleJoinSubtitle;
+
+  /// Goi y o nhap ma
+  ///
+  /// In vi, this message translates to:
+  /// **'Chữ và số, không phân biệt hoa thường'**
+  String get coupleJoinHint;
+
+  /// Nut ket noi
+  ///
+  /// In vi, this message translates to:
+  /// **'Kết nối'**
+  String get coupleJoinAction;
+
+  /// Tieu de xac nhan thay couple
+  ///
+  /// In vi, this message translates to:
+  /// **'Thay hồ sơ hiện tại?'**
+  String get coupleJoinReplaceTitle;
+
+  /// Noi dung xac nhan thay couple
+  ///
+  /// In vi, this message translates to:
+  /// **'{count, plural, =0{Hồ sơ bạn đã tạo sẽ được thay bằng hồ sơ của người ấy.} other{Hồ sơ bạn đã tạo và {count} kỷ niệm trong đó sẽ bị xóa, thay bằng hồ sơ của người ấy.}}'**
+  String coupleJoinReplaceBody(int count);
+
+  /// Nut xac nhan thay couple
+  ///
+  /// In vi, this message translates to:
+  /// **'Thay và kết nối'**
+  String get coupleJoinReplaceConfirm;
+
+  /// Loi ma sai
+  ///
+  /// In vi, this message translates to:
+  /// **'Mã không đúng hoặc đã hết hạn.'**
+  String get coupleErrorCodeInvalid;
+
+  /// Loi couple da du
+  ///
+  /// In vi, this message translates to:
+  /// **'Couple này đã đủ hai người.'**
+  String get coupleErrorFull;
+
+  /// Loi da co couple
+  ///
+  /// In vi, this message translates to:
+  /// **'Bạn đang kết nối với người khác. Hủy kết nối trước nhé.'**
+  String get coupleErrorAlreadyPaired;
+
+  /// Loi khong tim thay couple
+  ///
+  /// In vi, this message translates to:
+  /// **'Không tìm thấy hồ sơ couple.'**
+  String get coupleErrorNotFound;
+
+  /// Loi khong tim thay ky niem
+  ///
+  /// In vi, this message translates to:
+  /// **'Kỷ niệm này không còn nữa.'**
+  String get memoryErrorNotFound;
+
+  /// Mo ta tai khoan dang dang nhap
+  ///
+  /// In vi, this message translates to:
+  /// **'Đăng nhập bằng {provider, select, google{Google} facebook{Facebook} other{email}}'**
+  String settingsSignedInWith(String provider);
+
+  /// Dong xoa tai khoan
+  ///
+  /// In vi, this message translates to:
+  /// **'Xóa tài khoản'**
+  String get settingsDeleteAccount;
+
+  /// Tieu de xac nhan xoa tai khoan
+  ///
+  /// In vi, this message translates to:
+  /// **'Xóa tài khoản?'**
+  String get settingsDeleteAccountTitle;
+
+  /// Noi dung xac nhan xoa tai khoan
+  ///
+  /// In vi, this message translates to:
+  /// **'Tài khoản sẽ bị xóa vĩnh viễn. Nếu bạn đang ở một mình trong couple, mọi kỷ niệm cũng bị xóa.'**
+  String get settingsDeleteAccountBody;
 }
 
 class _LDelegate extends LocalizationsDelegate<L> {

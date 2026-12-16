@@ -23,6 +23,12 @@ class LovyTextField extends StatelessWidget {
     this.onChanged,
     this.readOnly = false,
     this.onTap,
+    this.obscureText = false,
+    this.keyboardType,
+    this.autofillHints,
+    this.textCapitalization = TextCapitalization.none,
+    this.textInputAction,
+    this.onSubmitted,
   });
 
   final TextEditingController? controller;
@@ -36,6 +42,12 @@ class LovyTextField extends StatelessWidget {
   final ValueChanged<String>? onChanged;
   final bool readOnly;
   final VoidCallback? onTap;
+  final bool obscureText;
+  final TextInputType? keyboardType;
+  final Iterable<String>? autofillHints;
+  final TextCapitalization textCapitalization;
+  final TextInputAction? textInputAction;
+  final ValueChanged<String>? onSubmitted;
 
   @override
   Widget build(BuildContext context) {
@@ -89,6 +101,14 @@ class LovyTextField extends StatelessWidget {
                   readOnly: readOnly,
                   onTap: onTap,
                   maxLines: maxLines,
+                  obscureText: obscureText,
+                  keyboardType: keyboardType,
+                  autofillHints: autofillHints,
+                  textCapitalization: textCapitalization,
+                  textInputAction: textInputAction,
+                  onSubmitted: onSubmitted,
+                  autocorrect: !obscureText,
+                  enableSuggestions: !obscureText,
                   cursorColor: c.accent,
                   style: LovyType.callout.copyWith(color: c.textPrimary),
                   decoration: InputDecoration(

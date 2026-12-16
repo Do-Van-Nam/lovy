@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Facebook Login (flutter_facebook_auth): the app's values
+         from developers.facebook.com → App settings → Basic / Advanced.
+         fb_login_protocol_scheme is "fb" + the app id. -->
+    <string name="facebook_app_id" translatable="false">1427823802495822</string>
+    <string name="fb_login_protocol_scheme" translatable="false">fb1427823802495822</string>
+    <string name="facebook_client_token" translatable="false">0ae2d9c12f4660607cd6e7e66a8e7d37</string>
+</resources>

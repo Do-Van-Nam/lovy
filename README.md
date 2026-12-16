@@ -140,6 +140,12 @@ Thêm khoá mới vào **cả hai** file `lib/l10n/app_vi.arb` và
 
 ## Ảnh mẫu
 
-`assets/images/demo/` là ảnh dựng sẵn để thay cho ảnh thật trong bản
-thiết kế. Thay bằng ảnh của bạn khi cần — giữ nguyên tên file, hoặc cập
-nhật đường dẫn trong `lib/data/repositories/lovy_repository.dart`.
+`assets/images/demo/` là ảnh dựng sẵn từ giai đoạn thiết kế; app không
+còn seed dữ liệu từ đây — couple và kỷ niệm lấy từ Lovy API
+(`D:\lovy-backend`).
+
+## Môi trường API
+
+Chọn bằng `--dart-define=APP_ENV=dev|prod`. Nếu không truyền, bản release
+dùng `prod`, còn debug/profile dùng `dev` (API local, cổng 4000). Trỏ tới
+server khác bằng `--dart-define=API_BASE_URL=https://.../api/v1`.

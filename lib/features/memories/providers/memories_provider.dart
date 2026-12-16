@@ -1,61 +1,104 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:uuid/uuid.dart';
 
 import '../../../data/models/memory.dart';
-import '../../../data/repositories/lovy_repository.dart';
-import '../../shell/providers/couple_provider.dart';
+import '../../../data/repositories/memory_repository.dart';
+import '../../../data/repositories/upload_repository.dart';
+import '../../../shared/widgets/lovy_image.dart';
+import '../../auth/providers/session_provider.dart';
 
 /// Which view the memories screen is showing.
 enum MemoriesTab { grid, calendar }
 
-/// All saved memories, newest first.
+/// All of the couple's memories, newest first, mirrored from the API.
+///
+/// Local photo paths (camera, gallery) are uploaded before a memory is
+/// saved; the list then adopts the server's copy with readable URLs.
 class MemoriesNotifier extends StateNotifier<List<Memory>> {
-  MemoriesNotifier(this._repo) : super(_sorted(_repo.loadMemories()));
+  MemoriesNotifier(this._ref) : super(const []);
 
-  final LovyRepository _repo;
-  static const _uuid = Uuid();
+  final Ref _ref;
+
+  MemoryRepository get _repo => _ref.read(memoryRepositoryProvider);
+  UploadRepository get _uploads => _ref.read(uploadRepositoryProvider);
 
   static List<Memory> _sorted(List<Memory> list) {
     final copy = [...list]..sort((a, b) => b.date.compareTo(a.date));
     return List.unmodifiable(copy);
   }
 
-  Future<void> _commit(List<Memory> next) async {
-    state = _sorted(next);
-    await _repo.saveMemories(state);
+  void _set(List<Memory> next) {
+    if (mounted) state = _sorted(next);
   }
 
-  /// Creates a memory and returns its new id.
+  Future<void> load() async => _set(await _repo.fetchAll());
+
+  /// Keys for [photos] in order: already-uploaded photos of [original]
+  /// keep their key, local files are uploaded.
+  Future<List<String>> _keysFor(List<String> photos, Memory? original) async {
+    final keys = List<String?>.filled(photos.length, null);
+    final pending = <int>[];
+    for (var i = 0; i < photos.length; i++) {
+      final known = original?.keyOf(photos[i]);
+      if (known != null) {
+        keys[i] = known;
+      } else if (LovyImage.isLocalFile(photos[i])) {
+        pending.add(i);
+      }
+    }
+    final uploaded = await _uploads.uploadAll(
+      [for (final i in pending) photos[i]],
+      UploadPurpose.memoryPhoto,
+    );
+    for (var j = 0; j < pending.length; j++) {
+      keys[pending[j]] = uploaded[j];
+    }
+    return keys.whereType<String>().toList();
+  }
+
+  /// Uploads [photos] and creates the memory; returns its new id.
   Future<String> add({
     required String title,
     required DateTime date,
     required List<String> photos,
     String note = '',
   }) async {
-    final id = _uuid.v4();
-    final memory = Memory(
-      id: id,
+    final memory = await _repo.create(
       title: title,
       date: date,
-      cover: photos.isNotEmpty ? photos.first : '',
       note: note,
-      photos: photos,
+      photoKeys: await _keysFor(photos, null),
     );
-    await _commit([...state, memory]);
-    return id;
+    _set([...state, memory]);
+    return memory.id;
   }
 
-  Future<void> update(Memory memory) => _commit([
-        for (final m in state)
-          if (m.id == memory.id) memory else m,
-      ]);
+  /// Saves an edited copy of a memory. Its [Memory.photos] may mix photos
+  /// already in the memory with new local files, in the new order.
+  Future<void> update(Memory memory) async {
+    final original = byId(memory.id);
+    final saved = await _repo.update(
+      memory.id,
+      title: memory.title,
+      date: memory.date,
+      note: memory.note,
+      photoKeys: await _keysFor(memory.photos, original),
+    );
+    _set([
+      for (final m in state)
+        if (m.id == saved.id) saved else m,
+    ]);
+  }
 
-  Future<void> remove(String id) =>
-      _commit([for (final m in state) if (m.id != id) m]);
+  Future<void> remove(String id) async {
+    await _repo.delete(id);
+    _set([
+      for (final m in state)
+        if (m.id != id) m,
+    ]);
+  }
 
-  /// Drops every memory, seed ones included. Persisting the empty list
-  /// also stops the seed from coming back on the next launch.
-  Future<void> clear() => _commit(const []);
+  /// Forgets the local copy (after leaving the couple).
+  void clear() => _set(const []);
 
   Memory? byId(String id) {
     for (final m in state) {
@@ -67,7 +110,8 @@ class MemoriesNotifier extends StateNotifier<List<Memory>> {
 
 final memoriesProvider =
     StateNotifierProvider<MemoriesNotifier, List<Memory>>((ref) {
-  return MemoriesNotifier(ref.watch(lovyRepositoryProvider));
+  ref.watch(sessionUserIdProvider);
+  return MemoriesNotifier(ref);
 });
 
 /// Looks one memory up by id, so detail screens rebuild on edits.

@@ -45,6 +45,8 @@ class CoupleStep extends ConsumerWidget {
           draft: draft.him,
           onUpdate: notifier.updateHim,
           showErrors: showErrors,
+          isMe: draft.meIsHim,
+          onMarkMe: () => notifier.setMeIsHim(true),
         ),
         SizedBox(height: LovySpace.s4),
         _PartnerForm(
@@ -53,6 +55,8 @@ class CoupleStep extends ConsumerWidget {
           draft: draft.her,
           onUpdate: notifier.updateHer,
           showErrors: showErrors,
+          isMe: !draft.meIsHim,
+          onMarkMe: () => notifier.setMeIsHim(false),
         ),
       ],
     );
@@ -66,9 +70,15 @@ class _PartnerForm extends StatefulWidget {
     required this.draft,
     required this.onUpdate,
     required this.showErrors,
+    required this.isMe,
+    required this.onMarkMe,
   });
 
   final String label;
+  /// Whether this profile is the person filling in the form; the other
+  /// one is left open for the partner to claim with the invite code.
+  final bool isMe;
+  final VoidCallback onMarkMe;
   final IconData icon;
   final PartnerDraft draft;
   final void Function(PartnerDraft Function(PartnerDraft)) onUpdate;
@@ -158,6 +168,17 @@ class _PartnerFormState extends State<_PartnerForm> {
                         Text(
                           widget.label,
                           style: LovyType.title3.copyWith(color: c.textPrimary),
+                        ),
+                        const Spacer(),
+                        LovyChip(
+                          label: widget.isMe
+                              ? l10n.onboardThisIsMe
+                              : l10n.onboardMarkAsMe,
+                          small: true,
+                          tone: widget.isMe
+                              ? LovyChipTone.selected
+                              : LovyChipTone.neutral,
+                          onTap: widget.isMe ? null : widget.onMarkMe,
                         ),
                       ],
                     ),

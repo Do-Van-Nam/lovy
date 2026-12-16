@@ -22,6 +22,7 @@ class LovyButton extends StatelessWidget {
     this.block = false,
     this.startIcon,
     this.endIcon,
+    this.loading = false,
   });
 
   final String label;
@@ -31,6 +32,9 @@ class LovyButton extends StatelessWidget {
   final bool block;
   final Widget? startIcon;
   final Widget? endIcon;
+
+  /// Shows a spinner in place of the label and ignores taps.
+  final bool loading;
 
   double get _height => switch (size) {
         LovyButtonSize.sm => 36,
@@ -53,7 +57,7 @@ class LovyButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    final enabled = onPressed != null;
+    final enabled = onPressed != null || loading;
 
     final (Color bg, Color fg) = switch (variant) {
       LovyButtonVariant.primary => (c.accent, c.onAccent),
@@ -66,7 +70,7 @@ class LovyButton extends StatelessWidget {
     return Opacity(
       opacity: enabled ? 1 : 0.4,
       child: PressScale(
-        onTap: onPressed,
+        onTap: loading ? null : onPressed,
         scale: 0.97,
         child: Container(
           height: _height.h,
@@ -79,7 +83,17 @@ class LovyButton extends StatelessWidget {
           child: Row(
             mainAxisSize: block ? MainAxisSize.max : MainAxisSize.min,
             mainAxisAlignment: MainAxisAlignment.center,
-            children: [
+            children: loading
+                ? [
+                    SizedBox.square(
+                      dimension: (_fontSize + 2).sp,
+                      child: CircularProgressIndicator(
+                        strokeWidth: 2.4,
+                        color: fg,
+                      ),
+                    ),
+                  ]
+                : [
               if (startIcon != null) ...[
                 IconTheme.merge(
                   data: IconThemeData(color: fg, size: 20.sp),

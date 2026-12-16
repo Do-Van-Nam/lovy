@@ -7,7 +7,9 @@ import '../../../core/extensions/l10n_extension.dart';
 import '../../../core/router/app_router.dart';
 import '../../../core/theme/lovy_colors.dart';
 import '../../../core/theme/lovy_tokens.dart';
+import '../../../core/network/error_messages.dart';
 import '../../../shared/widgets/ds/ds.dart';
+import '../../../shared/widgets/lovy_toast.dart';
 import '../providers/onboard_provider.dart';
 import 'widgets/couple_step.dart';
 import 'widgets/since_step.dart';
@@ -59,8 +61,14 @@ class _OnboardScreenState extends ConsumerState<OnboardScreen> {
     }
     FocusScope.of(context).unfocus();
     setState(() => _saving = true);
-    await ref.read(onboardProvider.notifier).finish();
-    if (mounted) context.go(Routes.home);
+    try {
+      await ref.read(onboardProvider.notifier).finish();
+      if (mounted) context.go(Routes.home);
+    } catch (e) {
+      if (!mounted) return;
+      setState(() => _saving = false);
+      showLovyToast(context, errorMessage(context.l10n, e), error: true);
+    }
   }
 
   @override
@@ -151,6 +159,7 @@ class _OnboardScreenState extends ConsumerState<OnboardScreen> {
                       label: label,
                       size: LovyButtonSize.lg,
                       block: true,
+                      loading: _saving,
                       onPressed: canContinue ? _next : null,
                     ),
                   ],

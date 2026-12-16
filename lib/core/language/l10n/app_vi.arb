@@ -554,5 +554,361 @@
   "zodiacPisces": "Cung Song Ngư",
   "@zodiacPisces": {
     "description": "Cung hoang dao"
+  },
+  "commonRetry": "Thử lại",
+  "@commonRetry": {
+    "description": "Nut thu lai sau loi"
+  },
+  "errorGeneric": "Có lỗi xảy ra, thử lại sau nhé.",
+  "@errorGeneric": {
+    "description": "Loi chung"
+  },
+  "errorNetwork": "Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại nhé.",
+  "@errorNetwork": {
+    "description": "Loi mang"
+  },
+  "errorSessionExpired": "Phiên đăng nhập đã hết hạn, đăng nhập lại nhé.",
+  "@errorSessionExpired": {
+    "description": "Phien dang nhap het han"
+  },
+  "errorRateLimited": "Bạn thao tác hơi nhanh, đợi một chút rồi thử lại nhé.",
+  "@errorRateLimited": {
+    "description": "Bi gioi han tan suat"
+  },
+  "errorPhotoTooLarge": "Ảnh quá lớn (tối đa 15 MB).",
+  "@errorPhotoTooLarge": {
+    "description": "Anh vuot dung luong"
+  },
+  "errorInvalidInput": "Thông tin chưa hợp lệ, kiểm tra lại nhé.",
+  "@errorInvalidInput": {
+    "description": "Du lieu khong hop le"
+  },
+  "authTitle": "Lưu giữ từng ngày bên nhau",
+  "@authTitle": {
+    "description": "Tieu de man dang nhap"
+  },
+  "authSubtitle": "Đăng nhập để cùng người ấy lưu kỷ niệm trên mọi thiết bị.",
+  "@authSubtitle": {
+    "description": "Phu de man dang nhap"
+  },
+  "authWithGoogle": "Tiếp tục với Google",
+  "@authWithGoogle": {
+    "description": "Nut dang nhap Google"
+  },
+  "authWithFacebook": "Tiếp tục với Facebook",
+  "@authWithFacebook": {
+    "description": "Nut dang nhap Facebook"
+  },
+  "authWithEmail": "Dùng email",
+  "@authWithEmail": {
+    "description": "Nut dang nhap bang email"
+  },
+  "authEmailSignInTitle": "Đăng nhập",
+  "@authEmailSignInTitle": {
+    "description": "Tieu de sheet dang nhap email"
+  },
+  "authEmailSignUpTitle": "Tạo tài khoản",
+  "@authEmailSignUpTitle": {
+    "description": "Tieu de sheet dang ky email"
+  },
+  "authFieldEmail": "Email",
+  "@authFieldEmail": {
+    "description": "Nhan o email"
+  },
+  "authFieldEmailHint": "ban@email.com",
+  "@authFieldEmailHint": {
+    "description": "Goi y o email"
+  },
+  "authFieldPassword": "Mật khẩu",
+  "@authFieldPassword": {
+    "description": "Nhan o mat khau"
+  },
+  "authSignIn": "Đăng nhập",
+  "@authSignIn": {
+    "description": "Nut dang nhap"
+  },
+  "authSignUp": "Đăng ký",
+  "@authSignUp": {
+    "description": "Nut dang ky"
+  },
+  "authForgotPassword": "Quên mật khẩu?",
+  "@authForgotPassword": {
+    "description": "Link quen mat khau"
+  },
+  "authNoAccount": "Chưa có tài khoản? Đăng ký",
+  "@authNoAccount": {
+    "description": "Link chuyen sang dang ky"
+  },
+  "authHaveAccount": "Đã có tài khoản? Đăng nhập",
+  "@authHaveAccount": {
+    "description": "Link chuyen sang dang nhap"
+  },
+  "authResetTitle": "Đặt lại mật khẩu",
+  "@authResetTitle": {
+    "description": "Tieu de quen mat khau"
+  },
+  "authResetSubtitle": "Nhập email, Lovy sẽ gửi link đặt lại mật khẩu.",
+  "@authResetSubtitle": {
+    "description": "Phu de quen mat khau"
+  },
+  "authResetSend": "Gửi link",
+  "@authResetSend": {
+    "description": "Nut gui link dat lai"
+  },
+  "authResetSent": "Đã gửi link đặt lại mật khẩu tới {email}.",
+  "@authResetSent": {
+    "description": "Thong bao da gui link dat lai",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authVerifyTitle": "Xác minh email",
+  "@authVerifyTitle": {
+    "description": "Tieu de xac minh email"
+  },
+  "authVerifySubtitle": "Lovy đã gửi link xác minh tới {email}. Mở link rồi quay lại đây nhé.",
+  "@authVerifySubtitle": {
+    "description": "Phu de xac minh email",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authVerifyDone": "Mình đã xác minh",
+  "@authVerifyDone": {
+    "description": "Nut da xac minh"
+  },
+  "authVerifyResend": "Gửi lại email",
+  "@authVerifyResend": {
+    "description": "Nut gui lai email xac minh"
+  },
+  "authVerifyResent": "Đã gửi lại email xác minh.",
+  "@authVerifyResent": {
+    "description": "Thong bao da gui lai"
+  },
+  "authEmailNotVerified": "Email chưa được xác minh. Mở link trong hộp thư rồi thử lại nhé.",
+  "@authEmailNotVerified": {
+    "description": "Loi email chua xac minh"
+  },
+  "authErrorWrongCredentials": "Email hoặc mật khẩu không đúng.",
+  "@authErrorWrongCredentials": {
+    "description": "Sai thong tin dang nhap"
+  },
+  "authErrorInvalidEmail": "Email chưa đúng định dạng.",
+  "@authErrorInvalidEmail": {
+    "description": "Email sai dinh dang"
+  },
+  "authErrorPasswordRequired": "Nhập mật khẩu nhé.",
+  "@authErrorPasswordRequired": {
+    "description": "Thieu mat khau"
+  },
+  "authErrorWeakPassword": "Mật khẩu cần ít nhất 6 ký tự.",
+  "@authErrorWeakPassword": {
+    "description": "Mat khau yeu"
+  },
+  "authErrorEmailInUse": "Email này đã có tài khoản, đăng nhập thay vì đăng ký nhé.",
+  "@authErrorEmailInUse": {
+    "description": "Email da duoc dung"
+  },
+  "authErrorUserDisabled": "Tài khoản này đã bị khóa.",
+  "@authErrorUserDisabled": {
+    "description": "Tai khoan bi khoa"
+  },
+  "authErrorProviderDisabled": "Cách đăng nhập này chưa được bật.",
+  "@authErrorProviderDisabled": {
+    "description": "Phuong thuc dang nhap chua bat"
+  },
+  "authErrorAccountExists": "Email này đã đăng nhập bằng cách khác. Dùng lại cách đó nhé.",
+  "@authErrorAccountExists": {
+    "description": "Email da dung voi provider khac"
+  },
+  "authErrorSignInFailed": "Đăng nhập không thành công, thử lại nhé.",
+  "@authErrorSignInFailed": {
+    "description": "Dang nhap that bai"
+  },
+  "onboardHaveCode": "Người ấy đã có Lovy? Nhập mã",
+  "@onboardHaveCode": {
+    "description": "Nut nhap ma o buoc chao mung"
+  },
+  "onboardThisIsMe": "Là tôi",
+  "@onboardThisIsMe": {
+    "description": "Chip danh dau ho so cua minh"
+  },
+  "onboardMarkAsMe": "Đây là tôi",
+  "@onboardMarkAsMe": {
+    "description": "Chip chon ho so cua minh"
+  },
+  "coupleSection": "Kết nối",
+  "@coupleSection": {
+    "description": "Tieu de muc ket noi trong cai dat"
+  },
+  "coupleSectionFootnote": "Gửi mã cho người ấy để cùng xem và thêm kỷ niệm.",
+  "@coupleSectionFootnote": {
+    "description": "Chu thich muc ket noi"
+  },
+  "coupleYourCode": "Mã của bạn",
+  "@coupleYourCode": {
+    "description": "Dong ma moi"
+  },
+  "coupleYourCodeDesc": "Chạm để sao chép",
+  "@coupleYourCodeDesc": {
+    "description": "Mo ta dong ma moi"
+  },
+  "coupleCodeCopied": "Đã sao chép mã.",
+  "@coupleCodeCopied": {
+    "description": "Thong bao da chep ma"
+  },
+  "coupleShareCode": "Chia sẻ mã",
+  "@coupleShareCode": {
+    "description": "Dong chia se ma"
+  },
+  "coupleShareMessage": "Cùng mình lưu kỷ niệm trên Lovy nhé! Mở app và nhập mã: {code}",
+  "@coupleShareMessage": {
+    "description": "Tin nhan chia se ma",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "coupleEnterCode": "Nhập mã của người ấy",
+  "@coupleEnterCode": {
+    "description": "Dong nhap ma"
+  },
+  "coupleEnterCodeDesc": "Liên kết với couple mà người ấy đã tạo",
+  "@coupleEnterCodeDesc": {
+    "description": "Mo ta dong nhap ma"
+  },
+  "coupleNewCode": "Tạo mã mới",
+  "@coupleNewCode": {
+    "description": "Dong tao ma moi"
+  },
+  "couplePairedWith": "Đã kết nối với {name}",
+  "@couplePairedWith": {
+    "description": "Dong da ket noi",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "couplePairedDesc": "Hai bạn cùng xem và thêm kỷ niệm",
+  "@couplePairedDesc": {
+    "description": "Mo ta da ket noi"
+  },
+  "coupleJoined": "Đã kết nối với {name}!",
+  "@coupleJoined": {
+    "description": "Thong bao ket noi thanh cong",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "coupleUnlink": "Hủy kết nối",
+  "@coupleUnlink": {
+    "description": "Dong huy ket noi"
+  },
+  "coupleUnlinkTitle": "Hủy kết nối?",
+  "@coupleUnlinkTitle": {
+    "description": "Tieu de xac nhan huy ket noi"
+  },
+  "coupleUnlinkBody": "Bạn sẽ không còn thấy kỷ niệm chung với {name}. Kỷ niệm vẫn ở lại với người ấy.",
+  "@coupleUnlinkBody": {
+    "description": "Noi dung xac nhan huy ket noi",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "coupleReset": "Thiết lập lại từ đầu",
+  "@coupleReset": {
+    "description": "Dong thiet lap lai"
+  },
+  "coupleResetTitle": "Thiết lập lại?",
+  "@coupleResetTitle": {
+    "description": "Tieu de xac nhan thiet lap lai"
+  },
+  "coupleResetBody": "Hồ sơ hai bạn và mọi kỷ niệm sẽ bị xóa vĩnh viễn.",
+  "@coupleResetBody": {
+    "description": "Noi dung xac nhan thiet lap lai"
+  },
+  "coupleJoinTitle": "Nhập mã của người ấy",
+  "@coupleJoinTitle": {
+    "description": "Tieu de sheet nhap ma"
+  },
+  "coupleJoinSubtitle": "Mã gồm 8 ký tự, nằm trong Cài đặt của người ấy.",
+  "@coupleJoinSubtitle": {
+    "description": "Phu de sheet nhap ma"
+  },
+  "coupleJoinHint": "Chữ và số, không phân biệt hoa thường",
+  "@coupleJoinHint": {
+    "description": "Goi y o nhap ma"
+  },
+  "coupleJoinAction": "Kết nối",
+  "@coupleJoinAction": {
+    "description": "Nut ket noi"
+  },
+  "coupleJoinReplaceTitle": "Thay hồ sơ hiện tại?",
+  "@coupleJoinReplaceTitle": {
+    "description": "Tieu de xac nhan thay couple"
+  },
+  "coupleJoinReplaceBody": "{count, plural, =0{Hồ sơ bạn đã tạo sẽ được thay bằng hồ sơ của người ấy.} other{Hồ sơ bạn đã tạo và {count} kỷ niệm trong đó sẽ bị xóa, thay bằng hồ sơ của người ấy.}}",
+  "@coupleJoinReplaceBody": {
+    "description": "Noi dung xac nhan thay couple",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "coupleJoinReplaceConfirm": "Thay và kết nối",
+  "@coupleJoinReplaceConfirm": {
+    "description": "Nut xac nhan thay couple"
+  },
+  "coupleErrorCodeInvalid": "Mã không đúng hoặc đã hết hạn.",
+  "@coupleErrorCodeInvalid": {
+    "description": "Loi ma sai"
+  },
+  "coupleErrorFull": "Couple này đã đủ hai người.",
+  "@coupleErrorFull": {
+    "description": "Loi couple da du"
+  },
+  "coupleErrorAlreadyPaired": "Bạn đang kết nối với người khác. Hủy kết nối trước nhé.",
+  "@coupleErrorAlreadyPaired": {
+    "description": "Loi da co couple"
+  },
+  "coupleErrorNotFound": "Không tìm thấy hồ sơ couple.",
+  "@coupleErrorNotFound": {
+    "description": "Loi khong tim thay couple"
+  },
+  "memoryErrorNotFound": "Kỷ niệm này không còn nữa.",
+  "@memoryErrorNotFound": {
+    "description": "Loi khong tim thay ky niem"
+  },
+  "settingsSignedInWith": "Đăng nhập bằng {provider, select, google{Google} facebook{Facebook} other{email}}",
+  "@settingsSignedInWith": {
+    "description": "Mo ta tai khoan dang dang nhap",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDeleteAccount": "Xóa tài khoản",
+  "@settingsDeleteAccount": {
+    "description": "Dong xoa tai khoan"
+  },
+  "settingsDeleteAccountTitle": "Xóa tài khoản?",
+  "@settingsDeleteAccountTitle": {
+    "description": "Tieu de xac nhan xoa tai khoan"
+  },
+  "settingsDeleteAccountBody": "Tài khoản sẽ bị xóa vĩnh viễn. Nếu bạn đang ở một mình trong couple, mọi kỷ niệm cũng bị xóa.",
+  "@settingsDeleteAccountBody": {
+    "description": "Noi dung xac nhan xoa tai khoan"
   }
 }

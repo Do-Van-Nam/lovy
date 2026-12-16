@@ -1,3 +1,4 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
@@ -19,6 +20,10 @@ Future<void> main() async {
     DeviceOrientation.portraitUp,
     DeviceOrientation.portraitDown,
   ]);
+
+  // Native config (google-services.json / GoogleService-Info.plist) of
+  // the Firebase project the API verifies ID tokens against.
+  await Firebase.initializeApp();
 
   final prefs = await SharedPreferences.getInstance();
 

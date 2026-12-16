@@ -6,6 +6,8 @@ import 'package:go_router/go_router.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../../core/extensions/l10n_extension.dart';
+import '../../../core/network/error_messages.dart';
+import '../../../shared/widgets/lovy_toast.dart';
 import '../../../core/language/generated/app_localizations.dart';
 import '../../../core/router/app_router.dart';
 import '../../../core/theme/lovy_colors.dart';
@@ -108,7 +110,14 @@ class MemoryDetailScreen extends ConsumerWidget {
     );
 
     if (confirmed != true) return;
-    await ref.read(memoriesProvider.notifier).remove(id);
+    try {
+      await ref.read(memoriesProvider.notifier).remove(id);
+    } catch (e) {
+      if (context.mounted) {
+        showLovyToast(context, errorMessage(context.l10n, e), error: true);
+      }
+      return;
+    }
     if (context.mounted) context.go(Routes.memories);
   }
 

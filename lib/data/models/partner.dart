@@ -1,5 +1,7 @@
 import 'package:flutter/foundation.dart';
 
+import '../../core/network/api_date.dart';
+
 /// One half of the couple, as shown on the home screen partner card.
 @immutable
 class Partner {
@@ -9,6 +11,8 @@ class Partner {
     required this.nickname,
     required this.birthday,
     this.avatar,
+    this.avatarKey,
+    this.linked = false,
   });
 
   final String id;
@@ -18,8 +22,15 @@ class Partner {
   final String nickname;
   final DateTime birthday;
 
-  /// Asset path or a file path picked on the device.
+  /// URL of the uploaded avatar, or a file path picked on the device that
+  /// has not been uploaded yet.
   final String? avatar;
+
+  /// Storage key of the uploaded avatar (null while [avatar] is local).
+  final String? avatarKey;
+
+  /// True once an account is linked to this profile.
+  final bool linked;
 
   /// Whole years since [birthday].
   int ageOn(DateTime now) {
@@ -42,6 +53,8 @@ class Partner {
       nickname: nickname ?? this.nickname,
       birthday: birthday ?? this.birthday,
       avatar: avatar ?? this.avatar,
+      avatarKey: avatarKey,
+      linked: linked,
     );
   }
 
@@ -49,16 +62,20 @@ class Partner {
         'id': id,
         'name': name,
         'nickname': nickname,
-        'birthday': birthday.toIso8601String(),
+        'birthday': apiDate(birthday),
         'avatar': avatar,
+        'avatarKey': avatarKey,
+        'linked': linked,
       };
 
   factory Partner.fromJson(Map<String, dynamic> json) => Partner(
         id: json['id'] as String,
         name: json['name'] as String,
         nickname: json['nickname'] as String? ?? '',
-        birthday: DateTime.parse(json['birthday'] as String),
+        birthday: parseApiDate(json['birthday'] as String),
         avatar: json['avatar'] as String?,
+        avatarKey: json['avatarKey'] as String?,
+        linked: json['linked'] as bool? ?? false,
       );
 
   @override
@@ -68,8 +85,10 @@ class Partner {
       other.name == name &&
       other.nickname == nickname &&
       other.birthday == birthday &&
-      other.avatar == avatar;
+      other.avatar == avatar &&
+      other.avatarKey == avatarKey &&
+      other.linked == linked;
 
   @override
-  int get hashCode => Object.hash(id, name, nickname, birthday, avatar);
+  int get hashCode => Object.hash(id, name, nickname, birthday, avatar, avatarKey, linked);
 }

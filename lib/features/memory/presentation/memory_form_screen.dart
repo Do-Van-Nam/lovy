@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
 
 import '../../../core/extensions/l10n_extension.dart';
+import '../../../core/network/error_messages.dart';
 import '../../../core/router/app_router.dart';
 import '../../../core/theme/lovy_colors.dart';
 import '../../../core/theme/lovy_tokens.dart';
@@ -38,6 +39,7 @@ class _MemoryFormScreenState extends ConsumerState<MemoryFormScreen> {
   DateTime _date = DateTime.now();
   List<String> _photos = <String>[];
   bool _loaded = false;
+  bool _saving = false;
   String? _error;
 
   @override
@@ -102,32 +104,49 @@ class _MemoryFormScreenState extends ConsumerState<MemoryFormScreen> {
       return;
     }
 
+    if (_saving) return;
     final title = _title.text.trim().isEmpty
         ? l10n.memoryCreateTitle
         : _title.text.trim();
     final notifier = ref.read(memoriesProvider.notifier);
     final id = widget.id;
 
-    if (id == null) {
-      await notifier.add(
-        title: title,
-        date: _date,
-        photos: _photos,
-        note: _note.text.trim(),
-      );
-    } else {
-      final existing = ref.read(memoryByIdProvider(id));
-      if (existing != null) {
-        await notifier.update(
-          existing.copyWith(
-            title: title,
-            date: _date,
-            cover: _photos.first,
-            note: _note.text.trim(),
-            photos: _photos,
-          ),
+    FocusScope.of(context).unfocus();
+    setState(() {
+      _saving = true;
+      _error = null;
+    });
+    try {
+      // New photos are uploaded first, so this can take a moment.
+      if (id == null) {
+        await notifier.add(
+          title: title,
+          date: _date,
+          photos: _photos,
+          note: _note.text.trim(),
         );
+      } else {
+        final existing = ref.read(memoryByIdProvider(id));
+        if (existing != null) {
+          await notifier.update(
+            existing.copyWith(
+              title: title,
+              date: _date,
+              cover: _photos.first,
+              note: _note.text.trim(),
+              photos: _photos,
+            ),
+          );
+        }
       }
+    } catch (e) {
+      if (mounted) {
+        setState(() {
+          _saving = false;
+          _error = errorMessage(l10n, e);
+        });
+      }
+      return;
     }
 
     if (!mounted) return;
@@ -376,6 +395,7 @@ class _MemoryFormScreenState extends ConsumerState<MemoryFormScreen> {
               label: l10n.memorySave,
               size: LovyButtonSize.lg,
               block: true,
+              loading: _saving,
               onPressed: _save,
             ),
           ],

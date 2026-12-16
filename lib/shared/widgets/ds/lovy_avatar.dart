@@ -1,10 +1,9 @@
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../core/theme/lovy_colors.dart';
 import '../../../core/theme/lovy_tokens.dart';
+import '../lovy_image.dart';
 
 /// `.lk-avatar--xs | --sm | --md | --lg | --xl`
 enum LovyAvatarSize { xs, sm, md, lg, xl }
@@ -96,12 +95,9 @@ class LovyAvatar extends StatelessWidget {
     );
   }
 
-  /// Seed avatars are bundled assets; picked ones are files on the device.
+  /// Assets, picked files and uploaded avatars all go through [LovyImage].
   static Widget? _image(String? src, Widget fallback) {
     if (src == null || src.isEmpty) return null;
-    Widget onError(BuildContext _, Object _, StackTrace? _) => fallback;
-    return src.startsWith('assets/')
-        ? Image.asset(src, fit: BoxFit.cover, errorBuilder: onError)
-        : Image.file(File(src), fit: BoxFit.cover, errorBuilder: onError);
+    return LovyImage(src: src, fallback: fallback);
   }
 }

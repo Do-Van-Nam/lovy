@@ -3,11 +3,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../core/router/app_router.dart';
+import '../../../core/extensions/l10n_extension.dart';
+import '../../../core/network/error_messages.dart';
 import '../../../core/theme/lovy_colors.dart';
 import '../../../core/theme/lovy_tokens.dart';
 import '../../../core/language/generated/app_localizations.dart';
-import '../providers/couple_provider.dart';
+import '../../../shared/widgets/ds/ds.dart';
 import '../providers/splash_provider.dart';
 
 /// Flutter-side splash. The native splash (flutter_native_splash) paints the
@@ -46,10 +47,10 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
   }
 
   Future<void> _boot() async {
-    await ref.read(splashProvider.notifier).warmUp();
-    if (!mounted) return;
-    final onboarded = ref.read(lovyRepositoryProvider).isOnboarded;
-    context.go(onboarded ? Routes.home : Routes.onboard);
+    final splash = ref.read(splashProvider.notifier);
+    await splash.warmUp();
+    if (!mounted || ref.read(splashProvider) != SplashStatus.ready) return;
+    context.go(splash.destination);
   }
 
   @override
@@ -62,6 +63,8 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
   Widget build(BuildContext context) {
     final c = context.c;
     final l = L.of(context);
+    final status = ref.watch(splashProvider);
+    final failure = ref.read(splashProvider.notifier).error;
 
     return Scaffold(
       backgroundColor: c.bg,
@@ -90,6 +93,37 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                 Text(
                   l.appName,
                   style: LovyType.title1.copyWith(color: c.textPrimary),
+                ),
+                // Offline at launch: say so and let the user retry rather
+                // than signing them out.
+                AnimatedSwitcher(
+                  duration: LovyMotion.base,
+                  child: status == SplashStatus.failed
+                      ? Padding(
+                          padding: EdgeInsets.fromLTRB(
+                            LovySpace.bodyH,
+                            LovySpace.s6,
+                            LovySpace.bodyH,
+                            0,
+                          ),
+                          child: Column(
+                            children: [
+                              Text(
+                                errorMessage(context.l10n, failure ?? ''),
+                                textAlign: TextAlign.center,
+                                style: LovyType.callout
+                                    .copyWith(color: c.textSecondary),
+                              ),
+                              SizedBox(height: LovySpace.s4),
+                              LovyButton(
+                                label: context.l10n.commonRetry,
+                                variant: LovyButtonVariant.secondary,
+                                onPressed: _boot,
+                              ),
+                            ],
+                          ),
+                        )
+                      : const SizedBox.shrink(),
                 ),
               ],
             ),

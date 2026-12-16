@@ -4,6 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:image_picker/image_picker.dart';
 
 import '../../../core/extensions/l10n_extension.dart';
+import '../../../core/network/error_messages.dart';
 import '../../../core/theme/lovy_colors.dart';
 import '../../../core/theme/lovy_tokens.dart';
 import '../../../core/utils/formatters.dart';
@@ -44,6 +45,8 @@ class _ProfileSheetState extends ConsumerState<ProfileSheet> {
       TextEditingController(text: widget.partner.nickname);
   late DateTime _birthday = widget.partner.birthday;
   late String? _avatar = widget.partner.avatar;
+  bool _saving = false;
+  String? _error;
 
   @override
   void dispose() {
@@ -71,17 +74,31 @@ class _ProfileSheetState extends ConsumerState<ProfileSheet> {
   }
 
   Future<void> _save() async {
-    await ref.read(coupleProvider.notifier).updatePartner(
-          widget.partner.copyWith(
-            name: _name.text.trim().isEmpty
-                ? widget.partner.name
-                : _name.text.trim(),
-            nickname: _nickname.text.trim(),
-            birthday: _birthday,
-            avatar: _avatar,
-          ),
-        );
-    if (mounted) Navigator.of(context).pop();
+    if (_saving) return;
+    setState(() {
+      _saving = true;
+      _error = null;
+    });
+    try {
+      await ref.read(coupleProvider.notifier).updatePartner(
+            widget.partner.copyWith(
+              name: _name.text.trim().isEmpty
+                  ? widget.partner.name
+                  : _name.text.trim(),
+              nickname: _nickname.text.trim(),
+              birthday: _birthday,
+              avatar: _avatar,
+            ),
+          );
+      if (mounted) Navigator.of(context).pop();
+    } catch (e) {
+      if (mounted) {
+        setState(() {
+          _saving = false;
+          _error = errorMessage(context.l10n, e);
+        });
+      }
+    }
   }
 
   @override
@@ -150,10 +167,19 @@ class _ProfileSheetState extends ConsumerState<ProfileSheet> {
             ],
           ),
           SizedBox(height: LovySpace.s4),
+          if (_error != null) ...[
+            Text(
+              _error!,
+              textAlign: TextAlign.center,
+              style: LovyType.footnote.copyWith(color: c.danger),
+            ),
+            SizedBox(height: LovySpace.s3),
+          ],
           LovyButton(
             label: l10n.profileSaveChanges,
             size: LovyButtonSize.lg,
             block: true,
+            loading: _saving,
             onPressed: _save,
           ),
         ],

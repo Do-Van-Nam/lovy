@@ -400,4 +400,286 @@ class LEn extends L {
 
   @override
   String get zodiacPisces => 'Pisces';
+
+  @override
+  String get commonRetry => 'Try again';
+
+  @override
+  String get errorGeneric => 'Something went wrong. Please try again.';
+
+  @override
+  String get errorNetwork =>
+      'Can\'t reach the server. Check your connection and try again.';
+
+  @override
+  String get errorSessionExpired =>
+      'Your session has expired. Please sign in again.';
+
+  @override
+  String get errorRateLimited =>
+      'Too many attempts. Wait a moment and try again.';
+
+  @override
+  String get errorPhotoTooLarge => 'That photo is too large (15 MB max).';
+
+  @override
+  String get errorInvalidInput =>
+      'Some details aren\'t valid. Please check and try again.';
+
+  @override
+  String get authTitle => 'Keep every day together';
+
+  @override
+  String get authSubtitle =>
+      'Sign in to keep your memories together, on every device.';
+
+  @override
+  String get authWithGoogle => 'Continue with Google';
+
+  @override
+  String get authWithFacebook => 'Continue with Facebook';
+
+  @override
+  String get authWithEmail => 'Use email';
+
+  @override
+  String get authEmailSignInTitle => 'Sign in';
+
+  @override
+  String get authEmailSignUpTitle => 'Create account';
+
+  @override
+  String get authFieldEmail => 'Email';
+
+  @override
+  String get authFieldEmailHint => 'you@email.com';
+
+  @override
+  String get authFieldPassword => 'Password';
+
+  @override
+  String get authSignIn => 'Sign in';
+
+  @override
+  String get authSignUp => 'Sign up';
+
+  @override
+  String get authForgotPassword => 'Forgot password?';
+
+  @override
+  String get authNoAccount => 'No account yet? Sign up';
+
+  @override
+  String get authHaveAccount => 'Already have an account? Sign in';
+
+  @override
+  String get authResetTitle => 'Reset password';
+
+  @override
+  String get authResetSubtitle =>
+      'Enter your email and we\'ll send you a reset link.';
+
+  @override
+  String get authResetSend => 'Send link';
+
+  @override
+  String authResetSent(String email) {
+    return 'We sent a reset link to $email.';
+  }
+
+  @override
+  String get authVerifyTitle => 'Verify your email';
+
+  @override
+  String authVerifySubtitle(String email) {
+    return 'We sent a verification link to $email. Open it, then come back here.';
+  }
+
+  @override
+  String get authVerifyDone => 'I\'ve verified';
+
+  @override
+  String get authVerifyResend => 'Resend email';
+
+  @override
+  String get authVerifyResent => 'Verification email sent again.';
+
+  @override
+  String get authEmailNotVerified =>
+      'Your email isn\'t verified yet. Open the link in your inbox and try again.';
+
+  @override
+  String get authErrorWrongCredentials => 'Wrong email or password.';
+
+  @override
+  String get authErrorInvalidEmail => 'That email doesn\'t look right.';
+
+  @override
+  String get authErrorPasswordRequired => 'Enter your password.';
+
+  @override
+  String get authErrorWeakPassword => 'Use at least 6 characters.';
+
+  @override
+  String get authErrorEmailInUse =>
+      'That email already has an account. Sign in instead.';
+
+  @override
+  String get authErrorUserDisabled => 'This account has been disabled.';
+
+  @override
+  String get authErrorProviderDisabled =>
+      'This sign-in method isn\'t available.';
+
+  @override
+  String get authErrorAccountExists =>
+      'This email already signs in another way. Use that method instead.';
+
+  @override
+  String get authErrorSignInFailed => 'Couldn\'t sign in. Please try again.';
+
+  @override
+  String get onboardHaveCode => 'Partner already on Lovy? Enter code';
+
+  @override
+  String get onboardThisIsMe => 'That\'s me';
+
+  @override
+  String get onboardMarkAsMe => 'This is me';
+
+  @override
+  String get coupleSection => 'Couple';
+
+  @override
+  String get coupleSectionFootnote =>
+      'Send your code to your partner so you can share memories.';
+
+  @override
+  String get coupleYourCode => 'Your code';
+
+  @override
+  String get coupleYourCodeDesc => 'Tap to copy';
+
+  @override
+  String get coupleCodeCopied => 'Code copied.';
+
+  @override
+  String get coupleShareCode => 'Share code';
+
+  @override
+  String coupleShareMessage(String code) {
+    return 'Let\'s keep our memories together on Lovy! Open the app and enter this code: $code';
+  }
+
+  @override
+  String get coupleEnterCode => 'Enter partner\'s code';
+
+  @override
+  String get coupleEnterCodeDesc => 'Link to the couple your partner set up';
+
+  @override
+  String get coupleNewCode => 'New code';
+
+  @override
+  String couplePairedWith(String name) {
+    return 'Linked with $name';
+  }
+
+  @override
+  String get couplePairedDesc => 'You both see and add memories';
+
+  @override
+  String coupleJoined(String name) {
+    return 'You\'re now linked with $name!';
+  }
+
+  @override
+  String get coupleUnlink => 'Unlink';
+
+  @override
+  String get coupleUnlinkTitle => 'Unlink?';
+
+  @override
+  String coupleUnlinkBody(String name) {
+    return 'You\'ll no longer see the memories shared with $name. They stay with your partner.';
+  }
+
+  @override
+  String get coupleReset => 'Start over';
+
+  @override
+  String get coupleResetTitle => 'Start over?';
+
+  @override
+  String get coupleResetBody =>
+      'Both profiles and every memory will be deleted for good.';
+
+  @override
+  String get coupleJoinTitle => 'Enter your partner\'s code';
+
+  @override
+  String get coupleJoinSubtitle =>
+      'It\'s 8 characters, found in your partner\'s Settings.';
+
+  @override
+  String get coupleJoinHint => 'Letters and digits, any case';
+
+  @override
+  String get coupleJoinAction => 'Link';
+
+  @override
+  String get coupleJoinReplaceTitle => 'Replace your current profile?';
+
+  @override
+  String coupleJoinReplaceBody(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'The profile you set up and its $count memories will be deleted and replaced by your partner\'s.',
+      one:
+          'The profile you set up and its 1 memory will be deleted and replaced by your partner\'s.',
+      zero: 'The profile you set up will be replaced by your partner\'s.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get coupleJoinReplaceConfirm => 'Replace and link';
+
+  @override
+  String get coupleErrorCodeInvalid => 'That code is wrong or has expired.';
+
+  @override
+  String get coupleErrorFull => 'That couple already has two people.';
+
+  @override
+  String get coupleErrorAlreadyPaired =>
+      'You\'re already linked with someone. Unlink first.';
+
+  @override
+  String get coupleErrorNotFound => 'Couple profile not found.';
+
+  @override
+  String get memoryErrorNotFound => 'This memory no longer exists.';
+
+  @override
+  String settingsSignedInWith(String provider) {
+    String _temp0 = intl.Intl.selectLogic(provider, {
+      'google': 'Google',
+      'facebook': 'Facebook',
+      'other': 'email',
+    });
+    return 'Signed in with $_temp0';
+  }
+
+  @override
+  String get settingsDeleteAccount => 'Delete account';
+
+  @override
+  String get settingsDeleteAccountTitle => 'Delete account?';
+
+  @override
+  String get settingsDeleteAccountBody =>
+      'Your account will be deleted for good. If you\'re alone in your couple, every memory goes too.';
 }

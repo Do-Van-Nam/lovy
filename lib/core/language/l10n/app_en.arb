@@ -554,5 +554,361 @@
   "zodiacPisces": "Pisces",
   "@zodiacPisces": {
     "description": "Cung hoang dao"
+  },
+  "commonRetry": "Try again",
+  "@commonRetry": {
+    "description": "Nut thu lai sau loi"
+  },
+  "errorGeneric": "Something went wrong. Please try again.",
+  "@errorGeneric": {
+    "description": "Loi chung"
+  },
+  "errorNetwork": "Can't reach the server. Check your connection and try again.",
+  "@errorNetwork": {
+    "description": "Loi mang"
+  },
+  "errorSessionExpired": "Your session has expired. Please sign in again.",
+  "@errorSessionExpired": {
+    "description": "Phien dang nhap het han"
+  },
+  "errorRateLimited": "Too many attempts. Wait a moment and try again.",
+  "@errorRateLimited": {
+    "description": "Bi gioi han tan suat"
+  },
+  "errorPhotoTooLarge": "That photo is too large (15 MB max).",
+  "@errorPhotoTooLarge": {
+    "description": "Anh vuot dung luong"
+  },
+  "errorInvalidInput": "Some details aren't valid. Please check and try again.",
+  "@errorInvalidInput": {
+    "description": "Du lieu khong hop le"
+  },
+  "authTitle": "Keep every day together",
+  "@authTitle": {
+    "description": "Tieu de man dang nhap"
+  },
+  "authSubtitle": "Sign in to keep your memories together, on every device.",
+  "@authSubtitle": {
+    "description": "Phu de man dang nhap"
+  },
+  "authWithGoogle": "Continue with Google",
+  "@authWithGoogle": {
+    "description": "Nut dang nhap Google"
+  },
+  "authWithFacebook": "Continue with Facebook",
+  "@authWithFacebook": {
+    "description": "Nut dang nhap Facebook"
+  },
+  "authWithEmail": "Use email",
+  "@authWithEmail": {
+    "description": "Nut dang nhap bang email"
+  },
+  "authEmailSignInTitle": "Sign in",
+  "@authEmailSignInTitle": {
+    "description": "Tieu de sheet dang nhap email"
+  },
+  "authEmailSignUpTitle": "Create account",
+  "@authEmailSignUpTitle": {
+    "description": "Tieu de sheet dang ky email"
+  },
+  "authFieldEmail": "Email",
+  "@authFieldEmail": {
+    "description": "Nhan o email"
+  },
+  "authFieldEmailHint": "you@email.com",
+  "@authFieldEmailHint": {
+    "description": "Goi y o email"
+  },
+  "authFieldPassword": "Password",
+  "@authFieldPassword": {
+    "description": "Nhan o mat khau"
+  },
+  "authSignIn": "Sign in",
+  "@authSignIn": {
+    "description": "Nut dang nhap"
+  },
+  "authSignUp": "Sign up",
+  "@authSignUp": {
+    "description": "Nut dang ky"
+  },
+  "authForgotPassword": "Forgot password?",
+  "@authForgotPassword": {
+    "description": "Link quen mat khau"
+  },
+  "authNoAccount": "No account yet? Sign up",
+  "@authNoAccount": {
+    "description": "Link chuyen sang dang ky"
+  },
+  "authHaveAccount": "Already have an account? Sign in",
+  "@authHaveAccount": {
+    "description": "Link chuyen sang dang nhap"
+  },
+  "authResetTitle": "Reset password",
+  "@authResetTitle": {
+    "description": "Tieu de quen mat khau"
+  },
+  "authResetSubtitle": "Enter your email and we'll send you a reset link.",
+  "@authResetSubtitle": {
+    "description": "Phu de quen mat khau"
+  },
+  "authResetSend": "Send link",
+  "@authResetSend": {
+    "description": "Nut gui link dat lai"
+  },
+  "authResetSent": "We sent a reset link to {email}.",
+  "@authResetSent": {
+    "description": "Thong bao da gui link dat lai",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authVerifyTitle": "Verify your email",
+  "@authVerifyTitle": {
+    "description": "Tieu de xac minh email"
+  },
+  "authVerifySubtitle": "We sent a verification link to {email}. Open it, then come back here.",
+  "@authVerifySubtitle": {
+    "description": "Phu de xac minh email",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authVerifyDone": "I've verified",
+  "@authVerifyDone": {
+    "description": "Nut da xac minh"
+  },
+  "authVerifyResend": "Resend email",
+  "@authVerifyResend": {
+    "description": "Nut gui lai email xac minh"
+  },
+  "authVerifyResent": "Verification email sent again.",
+  "@authVerifyResent": {
+    "description": "Thong bao da gui lai"
+  },
+  "authEmailNotVerified": "Your email isn't verified yet. Open the link in your inbox and try again.",
+  "@authEmailNotVerified": {
+    "description": "Loi email chua xac minh"
+  },
+  "authErrorWrongCredentials": "Wrong email or password.",
+  "@authErrorWrongCredentials": {
+    "description": "Sai thong tin dang nhap"
+  },
+  "authErrorInvalidEmail": "That email doesn't look right.",
+  "@authErrorInvalidEmail": {
+    "description": "Email sai dinh dang"
+  },
+  "authErrorPasswordRequired": "Enter your password.",
+  "@authErrorPasswordRequired": {
+    "description": "Thieu mat khau"
+  },
+  "authErrorWeakPassword": "Use at least 6 characters.",
+  "@authErrorWeakPassword": {
+    "description": "Mat khau yeu"
+  },
+  "authErrorEmailInUse": "That email already has an account. Sign in instead.",
+  "@authErrorEmailInUse": {
+    "description": "Email da duoc dung"
+  },
+  "authErrorUserDisabled": "This account has been disabled.",
+  "@authErrorUserDisabled": {
+    "description": "Tai khoan bi khoa"
+  },
+  "authErrorProviderDisabled": "This sign-in method isn't available.",
+  "@authErrorProviderDisabled": {
+    "description": "Phuong thuc dang nhap chua bat"
+  },
+  "authErrorAccountExists": "This email already signs in another way. Use that method instead.",
+  "@authErrorAccountExists": {
+    "description": "Email da dung voi provider khac"
+  },
+  "authErrorSignInFailed": "Couldn't sign in. Please try again.",
+  "@authErrorSignInFailed": {
+    "description": "Dang nhap that bai"
+  },
+  "onboardHaveCode": "Partner already on Lovy? Enter code",
+  "@onboardHaveCode": {
+    "description": "Nut nhap ma o buoc chao mung"
+  },
+  "onboardThisIsMe": "That's me",
+  "@onboardThisIsMe": {
+    "description": "Chip danh dau ho so cua minh"
+  },
+  "onboardMarkAsMe": "This is me",
+  "@onboardMarkAsMe": {
+    "description": "Chip chon ho so cua minh"
+  },
+  "coupleSection": "Couple",
+  "@coupleSection": {
+    "description": "Tieu de muc ket noi trong cai dat"
+  },
+  "coupleSectionFootnote": "Send your code to your partner so you can share memories.",
+  "@coupleSectionFootnote": {
+    "description": "Chu thich muc ket noi"
+  },
+  "coupleYourCode": "Your code",
+  "@coupleYourCode": {
+    "description": "Dong ma moi"
+  },
+  "coupleYourCodeDesc": "Tap to copy",
+  "@coupleYourCodeDesc": {
+    "description": "Mo ta dong ma moi"
+  },
+  "coupleCodeCopied": "Code copied.",
+  "@coupleCodeCopied": {
+    "description": "Thong bao da chep ma"
+  },
+  "coupleShareCode": "Share code",
+  "@coupleShareCode": {
+    "description": "Dong chia se ma"
+  },
+  "coupleShareMessage": "Let's keep our memories together on Lovy! Open the app and enter this code: {code}",
+  "@coupleShareMessage": {
+    "description": "Tin nhan chia se ma",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "coupleEnterCode": "Enter partner's code",
+  "@coupleEnterCode": {
+    "description": "Dong nhap ma"
+  },
+  "coupleEnterCodeDesc": "Link to the couple your partner set up",
+  "@coupleEnterCodeDesc": {
+    "description": "Mo ta dong nhap ma"
+  },
+  "coupleNewCode": "New code",
+  "@coupleNewCode": {
+    "description": "Dong tao ma moi"
+  },
+  "couplePairedWith": "Linked with {name}",
+  "@couplePairedWith": {
+    "description": "Dong da ket noi",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "couplePairedDesc": "You both see and add memories",
+  "@couplePairedDesc": {
+    "description": "Mo ta da ket noi"
+  },
+  "coupleJoined": "You're now linked with {name}!",
+  "@coupleJoined": {
+    "description": "Thong bao ket noi thanh cong",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "coupleUnlink": "Unlink",
+  "@coupleUnlink": {
+    "description": "Dong huy ket noi"
+  },
+  "coupleUnlinkTitle": "Unlink?",
+  "@coupleUnlinkTitle": {
+    "description": "Tieu de xac nhan huy ket noi"
+  },
+  "coupleUnlinkBody": "You'll no longer see the memories shared with {name}. They stay with your partner.",
+  "@coupleUnlinkBody": {
+    "description": "Noi dung xac nhan huy ket noi",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "coupleReset": "Start over",
+  "@coupleReset": {
+    "description": "Dong thiet lap lai"
+  },
+  "coupleResetTitle": "Start over?",
+  "@coupleResetTitle": {
+    "description": "Tieu de xac nhan thiet lap lai"
+  },
+  "coupleResetBody": "Both profiles and every memory will be deleted for good.",
+  "@coupleResetBody": {
+    "description": "Noi dung xac nhan thiet lap lai"
+  },
+  "coupleJoinTitle": "Enter your partner's code",
+  "@coupleJoinTitle": {
+    "description": "Tieu de sheet nhap ma"
+  },
+  "coupleJoinSubtitle": "It's 8 characters, found in your partner's Settings.",
+  "@coupleJoinSubtitle": {
+    "description": "Phu de sheet nhap ma"
+  },
+  "coupleJoinHint": "Letters and digits, any case",
+  "@coupleJoinHint": {
+    "description": "Goi y o nhap ma"
+  },
+  "coupleJoinAction": "Link",
+  "@coupleJoinAction": {
+    "description": "Nut ket noi"
+  },
+  "coupleJoinReplaceTitle": "Replace your current profile?",
+  "@coupleJoinReplaceTitle": {
+    "description": "Tieu de xac nhan thay couple"
+  },
+  "coupleJoinReplaceBody": "{count, plural, =0{The profile you set up will be replaced by your partner's.} =1{The profile you set up and its 1 memory will be deleted and replaced by your partner's.} other{The profile you set up and its {count} memories will be deleted and replaced by your partner's.}}",
+  "@coupleJoinReplaceBody": {
+    "description": "Noi dung xac nhan thay couple",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "coupleJoinReplaceConfirm": "Replace and link",
+  "@coupleJoinReplaceConfirm": {
+    "description": "Nut xac nhan thay couple"
+  },
+  "coupleErrorCodeInvalid": "That code is wrong or has expired.",
+  "@coupleErrorCodeInvalid": {
+    "description": "Loi ma sai"
+  },
+  "coupleErrorFull": "That couple already has two people.",
+  "@coupleErrorFull": {
+    "description": "Loi couple da du"
+  },
+  "coupleErrorAlreadyPaired": "You're already linked with someone. Unlink first.",
+  "@coupleErrorAlreadyPaired": {
+    "description": "Loi da co couple"
+  },
+  "coupleErrorNotFound": "Couple profile not found.",
+  "@coupleErrorNotFound": {
+    "description": "Loi khong tim thay couple"
+  },
+  "memoryErrorNotFound": "This memory no longer exists.",
+  "@memoryErrorNotFound": {
+    "description": "Loi khong tim thay ky niem"
+  },
+  "settingsSignedInWith": "Signed in with {provider, select, google{Google} facebook{Facebook} other{email}}",
+  "@settingsSignedInWith": {
+    "description": "Mo ta tai khoan dang dang nhap",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDeleteAccount": "Delete account",
+  "@settingsDeleteAccount": {
+    "description": "Dong xoa tai khoan"
+  },
+  "settingsDeleteAccountTitle": "Delete account?",
+  "@settingsDeleteAccountTitle": {
+    "description": "Tieu de xac nhan xoa tai khoan"
+  },
+  "settingsDeleteAccountBody": "Your account will be deleted for good. If you're alone in your couple, every memory goes too.",
+  "@settingsDeleteAccountBody": {
+    "description": "Noi dung xac nhan xoa tai khoan"
   }
 }

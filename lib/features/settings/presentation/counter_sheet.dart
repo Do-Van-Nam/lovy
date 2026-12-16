@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../core/extensions/l10n_extension.dart';
+import '../../../core/network/error_messages.dart';
 import '../../../core/theme/lovy_colors.dart';
 import '../../../core/theme/lovy_tokens.dart';
 import '../../../core/utils/formatters.dart';
@@ -32,6 +33,8 @@ class _CounterSheetState extends ConsumerState<CounterSheet> {
   DateTime? _since;
   String? _label;
   bool? _reminder;
+  bool _saving = false;
+  String? _error;
 
   @override
   Widget build(BuildContext context) {
@@ -93,11 +96,26 @@ class _CounterSheetState extends ConsumerState<CounterSheet> {
     }
 
     Future<void> save() async {
-      final notifier = ref.read(coupleProvider.notifier);
-      await notifier.setSince(since);
-      await notifier.setCounterLabel(label);
-      await notifier.setAnniversaryReminder(reminder);
-      if (context.mounted) Navigator.of(context).pop();
+      if (_saving) return;
+      setState(() {
+        _saving = true;
+        _error = null;
+      });
+      try {
+        await ref.read(coupleProvider.notifier).updateCounter(
+              since: since,
+              counterLabel: label,
+              anniversaryReminder: reminder,
+            );
+        if (context.mounted) Navigator.of(context).pop();
+      } catch (e) {
+        if (mounted) {
+          setState(() {
+            _saving = false;
+            _error = errorMessage(l10n, e);
+          });
+        }
+      }
     }
 
     return LovyBottomSheet(
@@ -163,10 +181,19 @@ class _CounterSheetState extends ConsumerState<CounterSheet> {
             ],
           ),
           SizedBox(height: LovySpace.s4),
+          if (_error != null) ...[
+            Text(
+              _error!,
+              textAlign: TextAlign.center,
+              style: LovyType.footnote.copyWith(color: c.danger),
+            ),
+            SizedBox(height: LovySpace.s3),
+          ],
           LovyButton(
             label: l10n.commonSave,
             size: LovyButtonSize.lg,
             block: true,
+            loading: _saving,
             onPressed: save,
           ),
         ],

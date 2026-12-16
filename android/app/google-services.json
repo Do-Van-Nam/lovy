@@ -1,34 +1,57 @@
 {
   "project_info": {
-    "project_number": "380677093202",
-    "project_id": "petpal-20508",
-    "storage_bucket": "petpal-20508.firebasestorage.app"
+    "project_number": "1045412276091",
+    "project_id": "lovy-78a5a",
+    "storage_bucket": "lovy-78a5a.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:380677093202:android:8af084affc85624b436c8b",
+        "mobilesdk_app_id": "1:1045412276091:android:02b38481c0e8b299e27fde",
         "android_client_info": {
           "package_name": "com.justcode.lovy"
         }
       },
       "oauth_client": [
         {
-          "client_id": "380677093202-96ulv04ipvlrc8l2pck4movm3kvacpv6.apps.googleusercontent.com",
+          "client_id": "1045412276091-5pae4b8bvmdmdgn2077runmafe7fg5b9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.justcode.lovy",
+            "certificate_hash": "3d5f0b120053ebe38108775686fd4456af6abac3"
+          }
+        },
+        {
+          "client_id": "1045412276091-gfksgv0mplprn37ddocvo99vf75o5e0f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.justcode.lovy",
+            "certificate_hash": "7a8338ab2b483467a8a0e8807cec9255937aa992"
+          }
+        },
+        {
+          "client_id": "1045412276091-0btiap7c61kc4f4pb0oonuf12dfqi0j7.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyBvUPgcSYA3B3AcY-tiDkZh26HcjdptvtY"
+          "current_key": "AIzaSyCNO6Lve1l97Hg0SaDr1du1AUqocccqK-Y"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "380677093202-96ulv04ipvlrc8l2pck4movm3kvacpv6.apps.googleusercontent.com",
+              "client_id": "1045412276091-0btiap7c61kc4f4pb0oonuf12dfqi0j7.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "1045412276091-qqle6870btls5brmupdmab5uurrhdo6b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.justcode.lovy"
+              }
             }
           ]
         }
