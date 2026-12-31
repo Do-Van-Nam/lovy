@@ -22,11 +22,35 @@
           }
         },
         {
+          "client_id": "1045412276091-duvcuam3h765sqfc73bf49ejhcc0souv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.justcode.lovy",
+            "certificate_hash": "fb60ef8c9d1a530091a6e8c4ac7145fc7ceb3666"
+          }
+        },
+        {
           "client_id": "1045412276091-gfksgv0mplprn37ddocvo99vf75o5e0f.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.justcode.lovy",
             "certificate_hash": "7a8338ab2b483467a8a0e8807cec9255937aa992"
+          }
+        },
+        {
+          "client_id": "1045412276091-qo7f6k5bki48bp0bvq1637jqtrcm2dp3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.justcode.lovy",
+            "certificate_hash": "eeabd48874e0cfc8376c98312b63bd40994cf89f"
+          }
+        },
+        {
+          "client_id": "1045412276091-v28sskm5bajk8pokqpohitcbv4khfkie.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.justcode.lovy",
+            "certificate_hash": "12d44317a104174d3e46aa78fc3c2b521848aade"
           }
         },
         {
